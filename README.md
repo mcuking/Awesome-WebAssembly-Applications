@@ -267,6 +267,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [VeilPress](https://lukaslabs.top/veilpress) - Offline-first forensic PDF & scanned-document redaction, Auto-PII scrubbing, and Bates exhibit packet studio in the browser. Runs self-hosted Tesseract.js WebAssembly OCR for scanned PDFs and phone photos alongside pixel burn-in redaction, metadata/EXIF stripping, and a second-pass Re-OCR zero-leak audit. Files never leave the device; no sign-up, works offline as a PWA. Freemium (free up to 5 pages/PDF), closed source.
 
+- [DocsWorks](https://docsworks.com) - Word processor and spreadsheet editor in the browser for Word, Excel and OpenDocument files. Runs LibreOffice Writer and Calc in a browser tab via a JIT compiler translating the x86_64 machine code to WebAssembly. Free, no account, closed source.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
