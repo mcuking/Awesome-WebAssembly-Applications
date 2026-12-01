@@ -50,6 +50,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Audio Forge Pro](https://audioforgepro.com) — Free browser-based audio editing suite running locally via ONNX Runtime Web (WebAssembly SIMD / WebGPU), Web Audio API, and WebCodecs: Silero VAD silence removal, voice-over auto-ducking, vocal and music stem separation, ITU-R BS.1770-4 LUFS normalization, audio-to-video waveform export, key/BPM detection, format conversion (WAV/M4A to MP3), and 8 audio effects. Files stay on the device; no account required.
 
+- [Keynou](https://keynou.com) — Free browser-based media and file toolkit: video conversion/compression, audio conversion, PDF compression and image tools running on FFmpeg.wasm and client-side libraries. Files are processed entirely in the browser; no sign-up, no watermarks.
+
 - [[Photoshop] Photoshop's journey to the web](https://web.dev/ps-on-the-web/)
 
 - [[Figma] WebAssembly cut Figma's load time by 3x](https://www.figma.com/blog/webassembly-cut-figmas-load-time-by-3x/)
