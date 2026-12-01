@@ -273,6 +273,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [DocsWorks](https://docsworks.com) - Word processor and spreadsheet editor in the browser for Word, Excel and OpenDocument files. Runs LibreOffice Writer and Calc in a browser tab via a JIT compiler translating the x86_64 machine code to WebAssembly. Free, no account, closed source.
 
+- [aremlabs](https://aremlabs.com) - 200+ free browser tools for GIF, video, audio, images and PDF, plus product-file converters for Turkish marketplaces (Trendyol, Hepsiburada, n11). Video and audio run on ffmpeg.wasm, including WebM to MOV with the alpha channel kept as ProRes 4444. Files are processed on the device and never uploaded; no account.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
