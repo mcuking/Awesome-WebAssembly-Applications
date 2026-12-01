@@ -52,6 +52,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Keynou](https://keynou.com) — Free browser-based media and file toolkit: video conversion/compression, audio conversion, PDF compression and image tools running on FFmpeg.wasm and client-side libraries. Files are processed entirely in the browser; no sign-up, no watermarks.
 
+- [EmoteSize](https://emotesize.com/) — Free in-browser Rust/WebAssembly image, GIF, APNG, Lottie, and PDF tools with zero server uploads.
+
 - [[Photoshop] Photoshop's journey to the web](https://web.dev/ps-on-the-web/)
 
 - [[Figma] WebAssembly cut Figma's load time by 3x](https://www.figma.com/blog/webassembly-cut-figmas-load-time-by-3x/)
