@@ -277,6 +277,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [aremlabs](https://aremlabs.com) - 200+ free browser tools for GIF, video, audio, images and PDF, plus product-file converters for Turkish marketplaces (Trendyol, Hepsiburada, n11). Video and audio run on ffmpeg.wasm, including WebM to MOV with the alpha channel kept as ProRes 4444. Files are processed on the device and never uploaded; no account.
 
+- [ShotEasy](https://shoteasy.fun) - Free, open-source (MIT) browser tools for screenshots, images, PDFs, QR codes, video, audio and OCR. Video and audio run on ffmpeg.wasm and image compression uses WebAssembly codecs; everything runs locally in the browser, no uploads and no sign-up. Available in 14 languages.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
