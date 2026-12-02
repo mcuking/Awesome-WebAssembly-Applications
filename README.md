@@ -279,6 +279,10 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [ShotEasy](https://shoteasy.fun) - Free, open-source (MIT) browser tools for screenshots, images, PDFs, QR codes, video, audio and OCR. Video and audio run on ffmpeg.wasm and image compression uses WebAssembly codecs; everything runs locally in the browser, no uploads and no sign-up. Available in 14 languages.
 
+- [BrowserPod](https://browserpod.io/) - Linux-like microVM that runs in a browser tab. A WebAssembly-native kernel runs Node.js, Rust and C++ programs, bash and git, each process in its own Web Worker, on a virtual filesystem that persists between sessions. Code runs on the user's device; public URLs for servers in the pod need the paid Edge tier. Free tier, closed source.
+
+- [BrowserCode](https://browsercode.io/) - In-browser development environment built on BrowserPod. Runs coding agents (Claude Code, Codex, Pi), JavaScript projects, and Java via [CheerpJ](https://cheerpj.com/), entirely in the tab, and lets you share them. Free, no account, closed source.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
