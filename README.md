@@ -127,6 +127,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [clipyouredit](https://clipyouredit.com) — Browser video editor built on FFmpeg.wasm: trims, crops, rotates, loops and converts clips locally, with straight cuts done as lossless stream copies and a loop finder that searches for the frame matching the in point. No upload by default, no account.
 
+- [mp4mini](https://mp4mini.com) — Free browser-local MP4 video compressor and toolbox built on WebCodecs and FFmpeg.wasm (with WebAssembly AAC/MP3 audio encoders via Mediabunny): compresses videos to exact MB targets (8, 10, 20, 25 or 50 MB for Discord, GitHub and Gmail), trims, merges, resizes, converts GIF/M4V to MP4 and extracts subtitles. Files never leave the browser; no sign-up, no watermark.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
