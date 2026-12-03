@@ -127,6 +127,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [clipyouredit](https://clipyouredit.com) — Browser video editor built on FFmpeg.wasm: trims, crops, rotates, loops and converts clips locally, with straight cuts done as lossless stream copies and a loop finder that searches for the frame matching the in point. No upload by default, no account.
 
+- [mp4mini](https://mp4mini.com) — Free browser-local MP4 video compressor and toolbox built on WebCodecs and FFmpeg.wasm (with WebAssembly AAC/MP3 audio encoders via Mediabunny): compresses videos to exact MB targets (8, 10, 20, 25 or 50 MB for Discord, GitHub and Gmail), trims, merges, resizes, converts GIF/M4V to MP4 and extracts subtitles. Files never leave the browser; no sign-up, no watermark.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
@@ -282,6 +284,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [BrowserPod](https://browserpod.io/) - Linux-like microVM that runs in a browser tab. A WebAssembly-native kernel runs Node.js, Rust and C++ programs, bash and git, each process in its own Web Worker, on a virtual filesystem that persists between sessions. Code runs on the user's device; public URLs for servers in the pod need the paid Edge tier. Free tier, closed source.
 
 - [BrowserCode](https://browsercode.io/) - In-browser development environment built on BrowserPod. Runs coding agents (Claude Code, Codex, Pi), JavaScript projects, and Java via [CheerpJ](https://cheerpj.com/), entirely in the tab, and lets you share them. Free, no account, closed source.
+
+- [[IBKR-ZeroTax Wasm] Deterministic Rust WebAssembly Interactive Brokers Flex XML auditor (FinCEN FBAR, CRA T1135, IRS Form 8949) running 100% inside local browser memory with zero uploads.](https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo)
 
 ### Machine Learning
 
