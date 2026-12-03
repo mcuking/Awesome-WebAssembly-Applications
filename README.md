@@ -281,6 +281,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [ShotEasy](https://shoteasy.fun) - Free, open-source (MIT) browser tools for screenshots, images, PDFs, QR codes, video, audio and OCR. Video and audio run on ffmpeg.wasm and image compression uses WebAssembly codecs; everything runs locally in the browser, no uploads and no sign-up. Available in 14 languages.
 
+- [[IBKR-ZeroTax Wasm] Deterministic Rust WebAssembly Interactive Brokers Flex XML auditor (FinCEN FBAR, CRA T1135, IRS Form 8949) running 100% inside local browser memory with zero uploads.](https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo)
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
