@@ -331,6 +331,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[cv.cm AI Image Upscaler] Real-ESRGAN (compact x4v3, photo and anime models, 1.3–4.9 MB) enlarges an image 2× or 4× in the browser with ONNX Runtime Web: WebGPU in fp16 when the device has it, otherwise the threaded WebAssembly build. Output up to 16 megapixels as PNG, JPEG or WebP; the image stays on the device, no account](https://cv.cm/en/image-upscaler/)
 
+- [[cv.cm AI Image Generator] Text to a 384 × 384 image with Janus-Pro-1B in the browser through Transformers.js on ONNX Runtime Web: the 1B model runs on WebGPU, its input-embedding step on the WebAssembly backend, and prompts in Chinese, Japanese, Korean, Vietnamese, Indonesian or Spanish are first translated to English by OPUS-MT on WebAssembly. About 1.5 GB downloaded once, optional 2× or 4× Real-ESRGAN upscale; the prompt stays on the device, no account](https://cv.cm/en/ai-image-generator/)
+
 ### Databases
 
 - [[absurd-sql] A future for SQL on the web](https://jlongster.com/future-sql-web)
