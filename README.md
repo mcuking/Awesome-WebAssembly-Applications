@@ -229,6 +229,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [ConvertSTL](https://convertstl.com) - Free browser-based 3D file converter, viewer and STL toolkit. STEP and IGES are tessellated by OpenCascade compiled to WebAssembly, alongside mesh formats (STL, OBJ, 3MF, PLY, GLB, glTF, FBX, DAE) and vector input (SVG, DXF); there are per-format viewers and STL repair, scale and simplify tools. Nothing is uploaded and no account is needed.
 
+- [FixSTL](https://fixstl.ai) - Free browser-based STL and 3MF mesh checker and repair tool powered by a Rust engine compiled to WebAssembly in a Web Worker. Fixes holes, non-manifold edges, flipped normals and small self-intersections with a conservative shape guard, plus nozzle-aware wall-thickness checks and batch repair (up to 20 files as zip + CSV). Nothing is uploaded and no account is needed.
+
 - [BrainCoder](https://braincoder.vercel.app) - 123+ free privacy-first browser tools — PDF compress/merge/split/redact/protect, images, JSON/SQL/XML formatters, regex, hashes, generators, converters — on a Rust/WASM (zpdf) PDF core, MIT open source; files never leave the device (proof page at /verify).
 
 - [Vellum](https://vellumpdf.ch/en) - Free browser-based PDF tools — merge, split, compress, OCR, sign, redact, convert to Word, Excel or Markdown — running entirely client-side: qpdf is compiled to WebAssembly for encryption, pdf.js and pdf-lib do the rest. Nothing is uploaded, no account, no watermark, and the site installs as an offline PWA. The engine is MIT open source and also ships as a command-line tool; four languages.
