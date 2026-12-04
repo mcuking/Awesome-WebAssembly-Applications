@@ -223,6 +223,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Pixeltools](https://pixeltools.io) - Free suite of browser-based tools for images, video, audio and PDF: compress, convert, resize, merge, remove background, OCR and more. Video and audio run on ffmpeg.wasm; everything is client-side WebAssembly, no uploads, no account.
 
+- Gee runs [CSV and JSON queries](https://gee.app/tools/local-csv-sql-explorer/) with SQLite Wasm, [image OCR](https://gee.app/tools/image-ocr/) with Tesseract.js, and [audio transcription](https://gee.app/tools/local-transcription/) with Whisper via Transformers.js (WebGPU or Wasm). All three process files in the browser with zero file uploads.
+
 - [DBConvert Data Viewers](https://streams.dbconvert.com/parquet-viewer) - Free browser-based viewers for Parquet, [JSONL/NDJSON](https://streams.dbconvert.com/jsonl-viewer) and [SQLite](https://streams.dbconvert.com/sqlite-viewer) files. DuckDB-WASM runs the Parquet and JSONL queries and the official sqlite-wasm build reads the databases, all inside the tab: the file is opened through a browser file handle and never uploaded. Read-only (SELECT), no install, no account.
 
 - [ConvertSTL](https://convertstl.com) - Free browser-based 3D file converter, viewer and STL toolkit. STEP and IGES are tessellated by OpenCascade compiled to WebAssembly, alongside mesh formats (STL, OBJ, 3MF, PLY, GLB, glTF, FBX, DAE) and vector input (SVG, DXF); there are per-format viewers and STL repair, scale and simplify tools. Nothing is uploaded and no account is needed.
