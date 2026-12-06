@@ -131,6 +131,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [mp4mini](https://mp4mini.com) — Free browser-local MP4 video compressor and toolbox built on WebCodecs and FFmpeg.wasm (with WebAssembly AAC/MP3 audio encoders via Mediabunny): compresses videos to exact MB targets (8, 10, 20, 25 or 50 MB for Discord, GitHub and Gmail), trims, merges, resizes, converts GIF/M4V to MP4 and extracts subtitles. Files never leave the browser; no sign-up, no watermark.
 
+- [Fileswich](https://fileswich.com/) — Free browser-based file toolkit with 119 PDF, image, document, audio and video tools. Office-to-PDF conversion runs LibreOffice compiled to WebAssembly, OCR uses Tesseract (WebAssembly), and MP3 encoding uses a WebAssembly encoder. Files never leave the device; no account.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
