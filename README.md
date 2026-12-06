@@ -14,6 +14,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [AVIF Crate](https://avifcrate.com/) — Converts AVIF images to JPG locally in the browser using the libavif WebAssembly decoder, with batch export and quality controls.
 
+- [Pixkiln](https://pixkiln.vercel.app) — Private batch image converter: HEIC (libheif compiled to WebAssembly), WebP and AVIF to JPG, PNG or PDF, entirely in the browser with folder drop and zip export; files are never uploaded.
+
 - [Drop & Clean](https://dropcleandone.com) — 100% in-browser private media suite: 48kHz neural audio denoise, video remux, and vector PDF redaction via WebAssembly (SIMD) and WebGPU. Zero server uploads.
 
 - [Collage Studio](https://collage-studio.app) - Free photo collage generator that uses WebAssembly to run a genetic algorithm, rapidly evolving thousands of layout variations to create seamless, gap-free collages without cropping your images.
