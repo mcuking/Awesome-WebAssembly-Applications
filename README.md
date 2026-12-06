@@ -130,6 +130,7 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [clipyouredit](https://clipyouredit.com) — Browser video editor built on FFmpeg.wasm: trims, crops, rotates, loops and converts clips locally, with straight cuts done as lossless stream copies and a loop finder that searches for the frame matching the in point. No upload by default, no account.
 
 - [mp4mini](https://mp4mini.com) — Free browser-local MP4 video compressor and toolbox built on WebCodecs and FFmpeg.wasm (with WebAssembly AAC/MP3 audio encoders via Mediabunny): compresses videos to exact MB targets (8, 10, 20, 25 or 50 MB for Discord, GitHub and Gmail), trims, merges, resizes, converts GIF/M4V to MP4 and extracts subtitles. Files never leave the browser; no sign-up, no watermark.
+- [Clipalio](https://clipalio.com/en/editor/) — Free video editor and single-purpose video tools in the browser: WebCodecs for editing and export, ffmpeg.wasm as a fallback, Whisper subtitles and background removal on ONNX Runtime Web, RNNoise WASM for noise removal. Files stay on the device; no account, no watermark.
 
 ### Visualization
 
