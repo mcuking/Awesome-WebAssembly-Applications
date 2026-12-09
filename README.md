@@ -8,6 +8,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 ### Media
 
+- [FreeCrow](https://freecrow.com/en/) — An [open-source](https://github.com/freecrow-project/freecrow-tools) set of free audio and video tools that run entirely in the browser: Whisper transcription and subtitle generation (transformers.js/ONNX on WebAssembly), plus an audio cutter, audio converter, video compressor and video to MP3 built on FFmpeg.wasm. Files never leave the device; no account.
+
 - [AIAC (SoundCraft DAW & Local Audio Suite)](https://aiac.app/soundcraft/) — Free browser-based audio studio featuring a pure Rust WebAssembly multitrack DAW (25+ DSP effects, MIDI piano roll, WAV/FLAC bounce), offline WebGPU/WASM Whisper transcription, ITU-R BS.1770-4 LUFS loudness meter, FFT Fake-FLAC spectral checker, and local ONNX stem separation. Files stay on device; no account required.
 
 - [SoundBench](https://soundbench.net/) — Free browser-based audio toolkit: convert, trim and edit audio with FFmpeg.wasm and LAME, spot fake lossless files with an FFT spectrum analyzer, and split vocals and instruments with Meta's HTDemucs on ONNX Runtime Web (WebGPU or Wasm). Files never leave the device; no account.
