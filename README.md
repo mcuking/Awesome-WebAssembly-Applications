@@ -138,6 +138,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Fileswich](https://fileswich.com/) — Free browser-based file toolkit with 119 PDF, image, document, audio and video tools. Office-to-PDF conversion runs LibreOffice compiled to WebAssembly, OCR uses Tesseract (WebAssembly), and MP3 encoding uses a WebAssembly encoder. Files never leave the device; no account.
 
+- [FotoApta](https://fotoapta.com/en/) - Free document-photo framing, cropping, and 4-by-6 or A4 print layouts. Its MediaPipe WebAssembly runtime runs face landmarks and segmentation on the device without uploading document photos.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
