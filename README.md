@@ -8,6 +8,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 ### Media
 
+- [ToolBuddy Image Compressor](https://www.toolbuddy.io/image-compressor) — Compresses JPEG, PNG and WebP images in the browser, with JPEG and PNG encoded by Rust code compiled to WebAssembly (mozjpeg-rs, imagequant and multi-threaded oxipng). It can also search for the highest quality that fits a target file size such as 100 KB, and handles batches.
+
 - [FreeCrow](https://freecrow.com/en/) — An [open-source](https://github.com/freecrow-project/freecrow-tools) set of free audio and video tools that run entirely in the browser: Whisper transcription and subtitle generation (transformers.js/ONNX on WebAssembly), plus an audio cutter, audio converter, video compressor and video to MP3 built on FFmpeg.wasm. Files never leave the device; no account.
 
 - [AIAC (SoundCraft DAW & Local Audio Suite)](https://aiac.app/soundcraft/) — Free browser-based audio studio featuring a pure Rust WebAssembly multitrack DAW (25+ DSP effects, MIDI piano roll, WAV/FLAC bounce), offline WebGPU/WASM Whisper transcription, ITU-R BS.1770-4 LUFS loudness meter, FFT Fake-FLAC spectral checker, and local ONNX stem separation. Files stay on device; no account required.
