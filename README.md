@@ -342,6 +342,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[cv.cm AI Image Generator] Text to a 384 × 384 image with Janus-Pro-1B in the browser through Transformers.js on ONNX Runtime Web: the 1B model runs on WebGPU, its input-embedding step on the WebAssembly backend, and prompts in Chinese, Japanese, Korean, Vietnamese, Indonesian or Spanish are first translated to English by OPUS-MT on WebAssembly. About 1.5 GB downloaded once, optional 2× or 4× Real-ESRGAN upscale; the prompt stays on the device, no account](https://cv.cm/en/ai-image-generator/)
 
+- [[cv.cm Image to Text] OCR in the browser with PaddleOCR's PP-OCRv6 small detection and recognition models (about 31 MB, plus a PP-OCRv5 Korean recognizer) on ONNX Runtime Web, always on the WebAssembly backend. Reads Chinese, Japanese (vertical columns too), Korean, English and other Latin-script languages, outlines each line on the picture and gives editable text; the image stays on the device, no account](https://cv.cm/en/image-to-text/)
+
 ### Databases
 
 - [[absurd-sql] A future for SQL on the web](https://jlongster.com/future-sql-web)
