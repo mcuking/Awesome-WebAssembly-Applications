@@ -311,6 +311,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[IBKR-ZeroTax Wasm] Deterministic Rust WebAssembly Interactive Brokers Flex XML auditor (FinCEN FBAR, CRA T1135, IRS Form 8949) running 100% inside local browser memory with zero uploads.](https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo)
 
+- [Open Doc Tools](https://opendoctools.com/) - 80 free PDF, image and document tools in English, German and French: merge, split, compress, sign, fill forms, PDF to Excel and OCR. 66 of them run in the browser, with OCR on Tesseract compiled to WebAssembly; files are not uploaded and no account is needed.
+
 - [[Blinkql] In-browser SQL workbench for CSV, Parquet, Excel and SQLite files, built on DuckDB-Wasm](https://blinkql.karthik.nz)
 
 ### Machine Learning
