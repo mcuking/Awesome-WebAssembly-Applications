@@ -196,6 +196,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[cv.cm Chess] Play chess against the computer in the browser at five levels: Stockfish 19 lite (single-threaded) compiled to WebAssembly, a 1.9 MB engine in a Web Worker that starts on the computer's first move, so the page needs no cross-origin isolation. The game is saved on the device; 9 languages, no account](https://cv.cm/en/chess/)
 
+- [[Metacube: Quantum Resistance] Open-source (MIT) multiplayer 3D voxel browser MMO that compiles its C++20 chunked greedy voxel mesher and lighting engine to WebAssembly](https://play.metacube.games)
+
 ### Online Productive Tools
 
 - [[AutoCAD] AutoCAD & WebAssembly: Moving a 30 Year Code Base to the Web](https://www.infoq.com/presentations/autocad-webassembly/)
