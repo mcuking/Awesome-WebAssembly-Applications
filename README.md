@@ -160,6 +160,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Seed Map Viewer](https://seedmapviewer.com/) — A Minecraft seed map running the cubiomes world-generation engine compiled to WebAssembly, entirely in the browser: biome maps for all three dimensions, plus village, structure and slime-chunk finders for any seed. Free, no signup.
 
+- [[Motion SDK] Open-source 3D engine in Rust on wgpu, compiled to WebAssembly, rendering typed TypeScript scenes on WebGPU or WebGL2 in the browser. Every demo is a live, playable scene.](https://motionsdk.dev/demos)
+
 ### Games
 
 - [[Mu Veyra] MU Online Season 6 in the browser: no download, no installation, 7 classes, Castle Siege, guilds and PvP. The client runs on WebAssembly with WebGPU (WebGL2 fallback).](https://muveyra.com/play/)
