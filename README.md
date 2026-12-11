@@ -142,6 +142,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [FotoApta](https://fotoapta.com/en/) - Free document-photo framing, cropping, and 4-by-6 or A4 print layouts. Its MediaPipe WebAssembly runtime runs face landmarks and segmentation on the device without uploading document photos.
 
+- [YToolkit](https://ytoolkit.app) — Free set of 114 browser tools for video, audio, image and YouTube creators: compress, trim, merge, resize and convert video, normalize and denoise audio, and transcribe with Whisper. Media tools run locally with WebAssembly and WebCodecs, so files are not uploaded; no signup, no watermark. Available in 11 languages. Closed source.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
