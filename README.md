@@ -315,6 +315,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Blinkql] In-browser SQL workbench for CSV, Parquet, Excel and SQLite files, built on DuckDB-Wasm](https://blinkql.karthik.nz)
 
+- [ESC/POS Previewer](https://ticketjs.com/tools/escpos-previewer) - Thermal receipt printer previewer: draws ticket HTML or raw ESC/POS bytes (hex or base64) on 58 or 80 mm paper, with QR codes, barcodes and cuts. A Go renderer and virtual printer compiled to WebAssembly run in the browser; nothing is uploaded. Free, no account, closed source.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
