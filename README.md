@@ -203,6 +203,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Metacube: Quantum Resistance] Open-source (MIT) multiplayer 3D voxel browser MMO that compiles its C++20 chunked greedy voxel mesher and lighting engine to WebAssembly](https://play.metacube.games)
 
+- [[TavlArena] Free, ad-free Backgammon and Turkish Tavla in the browser running the Rust wildbg neural-network engine compiled to WebAssembly in a Web Worker for 7 bot levels, with SHA-256 commit-reveal online dice verified by an MIT CLI (github.com/harish-anumula/tavlarena-dice).](https://tavlarena.com)
+
 ### Online Productive Tools
 
 - [[AutoCAD] AutoCAD & WebAssembly: Moving a 30 Year Code Base to the Web](https://www.infoq.com/presentations/autocad-webassembly/)
@@ -212,6 +214,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [[vim.wasm] Vim editor ported to WebAssembly](https://github.com/rhysd/vim.wasm)
 
 - [[PDFArenaArc] 100% private in-browser PDF productivity suite (compress, merge, split, redact) running entirely client-side via WebAssembly with zero server uploads](https://pdfarenaarc.com)
+
+- [[OrigamiTools] Free, ad-free suite of 75 browser-local file tools (PDF, image, OCR, audio/video, and DuckDB-WASM SQL) with a UI in 20 languages using WebAssembly, Web Workers, and client-side ONNX Runtime, paired with MIT-licensed privacy-audit and PDF redaction verifiers on GitHub.](https://origamitools.com)
 
 - [[Jupyter] JupyterLite: Jupyter ❤️ WebAssembly ❤️ Python](https://blog.jupyter.org/jupyterlite-jupyter-%EF%B8%8F-webassembly-%EF%B8%8F-python-f6e2e41ab3fa)
 
