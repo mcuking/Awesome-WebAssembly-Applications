@@ -145,6 +145,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [YToolkit](https://ytoolkit.app) — Free set of 114 browser tools for video, audio, image and YouTube creators: compress, trim, merge, resize and convert video, normalize and denoise audio, and transcribe with Whisper. Media tools run locally with WebAssembly and WebCodecs, so files are not uploaded; no signup, no watermark. Available in 11 languages. Closed source.
 
+- [VideoTranslator.org Media & Subtitle Tools](https://videotranslator.org/tools) — Free browser-local video/audio converter and audio extractor powered by FFmpeg.wasm, paired with client-side subtitle format converters (SRT, VTT, ASS, SSA, SMI, LRC, TXT, JSON, PDF, CSV, DOCX). All `/tools` format conversions run locally in the browser with no file upload and no account required (separate cloud AI subtitle translation and dubbing are optional on the main app).
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
