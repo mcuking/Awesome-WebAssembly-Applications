@@ -323,6 +323,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [ESC/POS Previewer](https://ticketjs.com/tools/escpos-previewer) - Thermal receipt printer previewer: draws ticket HTML or raw ESC/POS bytes (hex or base64) on 58 or 80 mm paper, with QR codes, barcodes and cuts. A Go renderer and virtual printer compiled to WebAssembly run in the browser; nothing is uploaded. Free, no account, closed source.
 
+- [devpad](https://sagox.github.io/devpad/) - Offline developer workbench compiled from Go to WebAssembly (`Cmd+K` UI): auto-detects and inspects JWTs, X.509 PEM certificates, cron expressions, CIDRs, UUIDv7/ULIDs, timestamps, URLs, JSON/YAML/TOML, regexes, Base64/Hex, hashes/HMACs, and structural diffs locally in the browser with zero network egress. MIT open source ([github.com/sagox/devpad](https://github.com/sagox/devpad)); also ships as a single-binary CLI.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
