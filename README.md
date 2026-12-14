@@ -147,6 +147,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [VideoTranslator.org Media & Subtitle Tools](https://videotranslator.org/tools) — Free browser-local video/audio converter and audio extractor powered by FFmpeg.wasm, paired with client-side subtitle format converters (SRT, VTT, ASS, SSA, SMI, LRC, TXT, JSON, PDF, CSV, DOCX). All `/tools` format conversions run locally in the browser with no file upload and no account required (separate cloud AI subtitle translation and dubbing are optional on the main app).
 
+- [Kadben audio tools](https://kadben.com/tools/mp3-cutter/) — Browser tools to cut, merge and compress MP3 files and convert WAV, FLAC, M4A, OGG and MP4 to MP3. MP3 encoding uses LAME compiled to WebAssembly, so files are processed in the browser and are not uploaded to a server. No sign-up.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
