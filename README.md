@@ -149,6 +149,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Kadben audio tools](https://kadben.com/tools/mp3-cutter/) — Browser tools to cut, merge and compress MP3 files and convert WAV, FLAC, M4A, OGG and MP4 to MP3. MP3 encoding uses LAME compiled to WebAssembly, so files are processed in the browser and are not uploaded to a server. No sign-up.
 
+- [LocalFileKit](https://www.getlocalfilekit.com/) — Free file tools that run in the browser with nothing uploaded. The audio and video tools (compress video, video to GIF, extract audio, convert to MP3) run on FFmpeg.wasm; it also compresses, resizes and converts images (JPG, PNG, WebP, AVIF, SVG, GIF, BMP) and merges, splits and rotates PDFs. No account.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
