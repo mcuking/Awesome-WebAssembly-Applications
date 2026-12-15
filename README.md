@@ -327,6 +327,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [devpad](https://sagox.github.io/devpad/) - Offline developer workbench compiled from Go to WebAssembly (`Cmd+K` UI): auto-detects and inspects JWTs, X.509 PEM certificates, cron expressions, CIDRs, UUIDv7/ULIDs, timestamps, URLs, JSON/YAML/TOML, regexes, Base64/Hex, hashes/HMACs, and structural diffs locally in the browser with zero network egress. MIT open source ([github.com/sagox/devpad](https://github.com/sagox/devpad)); also ships as a single-binary CLI.
 
+- [ZeroLog Migrate](https://zerolog.ch/migrate/) - Offline VMware ESXi to Proxmox VE migration planner compiled from Rust to WebAssembly: parses RVTools XLSX/CSV and VMX exports, solves N+1 cluster placement, and builds migration waves directly in the browser without uploading inventory data. MIT open source ([github.com/ZerologCH/zerolog-migrate](https://github.com/ZerologCH/zerolog-migrate)); pairs with an optional local Rust CLI runner.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
