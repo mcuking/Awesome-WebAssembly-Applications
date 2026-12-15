@@ -331,6 +331,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [ZeroLog Migrate](https://zerolog.ch/migrate/) - Offline VMware ESXi to Proxmox VE migration planner compiled from Rust to WebAssembly: parses RVTools XLSX/CSV and VMX exports, solves N+1 cluster placement, and builds migration waves directly in the browser without uploading inventory data. MIT open source ([github.com/ZerologCH/zerolog-migrate](https://github.com/ZerologCH/zerolog-migrate)); pairs with an optional local Rust CLI runner.
 
+- [planpeek](https://sagox.github.io/planpeek/) - Zero-upload SQL `EXPLAIN ANALYZE` flamegraph, row-misestimate detector, before/after plan diff, and `CREATE INDEX` advisor compiled from zero-dependency Rust to WebAssembly (196 KB `.wasm`, strict `connect-src 'none'`, shareable `#plan=` URL fragments). Supports PostgreSQL JSON/text, SQLite, and DuckDB. MIT open source ([github.com/sagox/planpeek](https://github.com/sagox/planpeek)); also ships as a 476 KB CLI, offline MCP server, and GitHub Action.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
