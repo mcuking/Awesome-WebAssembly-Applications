@@ -333,6 +333,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [planpeek](https://sagox.github.io/planpeek/) - Zero-upload SQL `EXPLAIN ANALYZE` flamegraph, row-misestimate detector, before/after plan diff, and `CREATE INDEX` advisor compiled from zero-dependency Rust to WebAssembly (196 KB `.wasm`, strict `connect-src 'none'`, shareable `#plan=` URL fragments). Supports PostgreSQL JSON/text, SQLite, and DuckDB. MIT open source ([github.com/sagox/planpeek](https://github.com/sagox/planpeek)); also ships as a 476 KB CLI, offline MCP server, and GitHub Action.
 
+- [thinkxray](https://sagox.github.io/thinkxray/) - Zero-LLM, zero-upload AI reasoning `<think>` trace X-Ray, overthinking-loop detector, and tool-output grounding verifier compiled from zero-dependency Rust to WebAssembly (strict `connect-src 'none'`, shareable `#trace=` URL fragments). Supports DeepSeek-R1/V4, Qwen3.8, OpenAI/vLLM JSON, and Claude Code `.jsonl` transcripts. MIT open source ([github.com/sagox/thinkxray](https://github.com/sagox/thinkxray)); also ships as a 516 KB CLI, offline MCP server, and GitHub Action.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
