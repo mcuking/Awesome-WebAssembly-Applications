@@ -361,6 +361,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Yap Online Dictation] Free speech-to-text dictation in the browser: speech recognition runs locally on WebGPU or WebAssembly, so the audio is never uploaded and no sign-up is needed](https://yapapp.cc/online-dictation)
 
+- [grpo-rollout-xray](https://sagox.github.io/grpo-rollout-xray/) - Zero-GPU, zero-upload GRPO/RLVR rollout forensics compiled from zero-dependency Rust to WebAssembly (strict `connect-src 'none'`, shareable `#rollout=` URL fragments): detects dead `std(reward)==0` advantage groups, length-hacking Pearson `r`, format-vs-accuracy decoupling, and truncation collapse across `verl`, `TRL`, and `OpenRLHF` JSONL dumps. MIT open source ([github.com/sagox/grpo-rollout-xray](https://github.com/sagox/grpo-rollout-xray)); also ships as a 559 KB CLI, offline MCP server, and GitHub Action.
+
 - [[DevHolster Background Remover] BiRefNet background removal in the browser through ONNX Runtime Web, on WebGPU in fp16 with a WebAssembly CPU fallback in fp32, up to 16 megapixels; the image stays on the device, no account](https://devholster.com/converters/background-remover/)
 
 - [[BeginThings Text to Speech] Kokoro-82M text to speech in the browser with kokoro-js on ONNX Runtime Web (WebAssembly), 7 US and UK English voices and WAV download; the model (about 80 MB) downloads once from a public CDN, no account](https://beginthings.com/free-tools/text-to-speech.html)
