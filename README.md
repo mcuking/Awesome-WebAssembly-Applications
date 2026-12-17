@@ -211,6 +211,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[TavlArena] Free, ad-free Backgammon and Turkish Tavla in the browser running the Rust wildbg neural-network engine compiled to WebAssembly in a Web Worker for 7 bot levels, with SHA-256 commit-reveal online dice verified by an MIT CLI (github.com/harish-anumula/tavlarena-dice).](https://tavlarena.com)
 
+- [[Grebe] Open-source backgammon engine compiled to WebAssembly: checker plays, cube decisions and resignations for money and match play, running in a Web Worker with no server. MIT, on npm as @backgammondb/grebe.](https://github.com/chalkstreamdev/grebe)
+
 ### Online Productive Tools
 
 - [[AutoCAD] AutoCAD & WebAssembly: Moving a 30 Year Code Base to the Web](https://www.infoq.com/presentations/autocad-webassembly/)
