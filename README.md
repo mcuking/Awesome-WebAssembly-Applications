@@ -346,6 +346,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Capsulith](https://nazeeh111.github.io/Capsulith/studio/image.html) - In-browser WebAssembly workbench ([source](https://github.com/nazeeh111/Capsulith)) for running preserved ARM64 functions and reopening initialized native memory state without the original application.
 
+- [Qiayan TTF and OTF to WOFF2 Converter](https://tools.qiayanai.com/tools/font-to-woff2/) - Converts a TrueType or OpenType font to WOFF2 in the browser using the WebAssembly build of the WOFF2 encoder.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
