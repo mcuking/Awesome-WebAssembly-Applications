@@ -343,6 +343,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [readme-visual-skill](https://sagox.github.io/readme-visual-skill/) - Zero-upload README visual auditor (0-100 across 10 engineering checks) and adaptive dark/light SVG generator (1200x400 hero banners, curved DAG architecture flows, and benchmark comparison cards) compiled from zero-dependency Rust to WebAssembly (strict `connect-src 'none'`, shareable `#preset=` URL fragments). MIT open source ([github.com/sagox/readme-visual-skill](https://github.com/sagox/readme-visual-skill)); also ships as an all-harness Agent Skill, 603 KB CLI, offline MCP server, and GitHub Action.
 
+- [Capsulith](https://nazeeh111.github.io/Capsulith/studio/image.html) - In-browser WebAssembly workbench ([source](https://github.com/nazeeh111/Capsulith)) for running preserved ARM64 functions and reopening initialized native memory state without the original application.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
