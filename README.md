@@ -152,6 +152,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [LocalFileKit](https://www.getlocalfilekit.com/) — Free file tools that run in the browser with nothing uploaded. The audio and video tools (compress video, video to GIF, extract audio, convert to MP3) run on FFmpeg.wasm; it also compresses, resizes and converts images (JPG, PNG, WebP, AVIF, SVG, GIF, BMP) and merges, splits and rotates PDFs. No account.
 
+- [MultimediaConverters](https://multimediaconverters.com/) — Free private file converters for video, audio, GIFs, images and PDFs that run on your device. Audio, video and GIF tools use FFmpeg WebAssembly (@ffmpeg/ffmpeg); PDF tools use pdf-lib and PDF.js. Selected files are processed on the device and are not sent to a conversion server. No account.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
