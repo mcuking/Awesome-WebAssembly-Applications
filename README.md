@@ -35,6 +35,7 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [SlingSite](https://slingsite.github.io) — Browser-based image and video compressor using FFmpeg.wasm: converts images to JPG/WebP/AVIF and video to VP9/HEVC/H.264, resized per device. No uploads. Free unlimited use.
 
 - [Zippic](https://zippic.app) — Free in-browser image compressor/converter (JPG/PNG/WebP/AVIF etc.) using WebAssembly codecs; files never leave the browser.
+- [PitchShiftLab](https://pitchshiftlab.com/) — Free browser-local audio pitch (±12 semitones, -31.77 ct A432 Hz) and pitch-locked BPM (0.50×–2.00×) studio built on Signalsmith Stretch (MIT) WebAssembly AudioWorklet with Vocal Formant Protection, waveform drag-to-loop, and Dedicated Worker 16-bit WAV / 192 kbps MP3 export. Zero server uploads; no account required.
 
 - [Free Background Remover](https://free-background-remover.web-free.site/?ref=awesome-wasm-applications) — Remove photo backgrounds in the browser with BiRefNet via ONNX Runtime Web; images stay on your device. No sign-up.
 
