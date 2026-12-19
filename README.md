@@ -176,6 +176,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Motion SDK] Open-source 3D engine in Rust on wgpu, compiled to WebAssembly, rendering typed TypeScript scenes on WebGPU or WebGL2 in the browser. Every demo is a live, playable scene.](https://motionsdk.dev/demos)
 
+- [[EdgeDepth Terminal] Replay crypto order books and trades in the browser with an open-source C++ terminal compiled to WebAssembly.](https://edgedepth.com/open-source)
+
 ### Games
 
 - [[Mu Veyra] MU Online Season 6 in the browser: no download, no installation, 7 classes, Castle Siege, guilds and PvP. The client runs on WebAssembly with WebGPU (WebGL2 fallback).](https://muveyra.com/play/)
