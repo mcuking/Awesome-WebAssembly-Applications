@@ -352,6 +352,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [PDF Bastion](https://pdfbastion.com/) - Free PDF tools in the browser, in 6 languages: merge, split, compress, sign, fill forms, redact, compare and OCR. Pages are rendered by PDFium, scans are read by Tesseract and images are re-encoded with the jSquash codecs, all compiled to WebAssembly. Files are not uploaded and no account is needed. The site is closed source; the library it runs on is open source (MIT, [GitHub](https://github.com/pdfbastion/pdfbastion)).
 
+- [svg2lottie](https://svg2lottie.pages.dev/) - Compiles animated SVG + CSS `@keyframes` into deterministic Lottie v5 JSON locally in the browser using Rust compiled to WebAssembly inside a Web Worker, with timeline scrubbing, skipped-element diagnostics, and JSON download. Files never leave the device and no account is needed. MIT open source ([GitHub](https://github.com/XueHua-s/svg2lottie)); also ships as an npm package and Agent Skill.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
