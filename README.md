@@ -63,6 +63,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [EmoteSize](https://emotesize.com/) — Free in-browser Rust/WebAssembly image, GIF, APNG, Lottie, and PDF tools with zero server uploads.
 
+- [NeverUpload](https://neverupload.ai/tools) — Free browser tools that convert and trim video and audio, transcribe speech, redact PDFs and remove photo metadata. MP3, AAC and FLAC encoding uses Mediabunny's WebAssembly encoders, and speech recognition runs on ONNX Runtime Web. Files are processed on the device and are not uploaded. One file at a time works without an account; batches need a free sign-in.
+
 - [[Photoshop] Photoshop's journey to the web](https://web.dev/ps-on-the-web/)
 
 - [[Figma] WebAssembly cut Figma's load time by 3x](https://www.figma.com/blog/webassembly-cut-figmas-load-time-by-3x/)
@@ -175,6 +177,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [Seed Map Viewer](https://seedmapviewer.com/) — A Minecraft seed map running the cubiomes world-generation engine compiled to WebAssembly, entirely in the browser: biome maps for all three dimensions, plus village, structure and slime-chunk finders for any seed. Free, no signup.
 
 - [[Motion SDK] Open-source 3D engine in Rust on wgpu, compiled to WebAssembly, rendering typed TypeScript scenes on WebGPU or WebGL2 in the browser. Every demo is a live, playable scene.](https://motionsdk.dev/demos)
+
+- [[EdgeDepth Terminal] Replay crypto order books and trades in the browser with an open-source C++ terminal compiled to WebAssembly.](https://edgedepth.com/open-source)
 
 ### Games
 
@@ -342,6 +346,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [thinkxray](https://sagox.github.io/thinkxray/) - Zero-LLM, zero-upload AI reasoning `<think>` trace X-Ray, overthinking-loop detector, and tool-output grounding verifier compiled from zero-dependency Rust to WebAssembly (strict `connect-src 'none'`, shareable `#trace=` URL fragments). Supports DeepSeek-R1/V4, Qwen3.8, OpenAI/vLLM JSON, and Claude Code `.jsonl` transcripts. MIT open source ([github.com/sagox/thinkxray](https://github.com/sagox/thinkxray)); also ships as a 516 KB CLI, offline MCP server, and GitHub Action.
 
+- [slide-deck-skill](https://sagox.github.io/slide-deck-skill/) - Zero-upload Markdown slide deck compiler, 8-check quality auditor (0-100), and 12-theme single-file HTML5/PDF/SVG studio compiled from zero-dependency Rust to WebAssembly (strict `connect-src 'none'`, speaker notes, overview grid, live theme cycling, shareable `#deck=` URL fragments). MIT open source ([github.com/sagox/slide-deck-skill](https://github.com/sagox/slide-deck-skill)); also ships as a 566 KB CLI, all-harness Agent Skill, offline MCP server, and GitHub Action.
+
 - [BTC Migration Kit](https://btcmigrationkit.com/) - Checks Bitcoin addresses against BIP 362 in the browser: a Rust module compiled to WebAssembly tells, for each address, whether the chain already shows the public key it depends on. Open source, MIT or Apache-2.0 ([github.com/btcmigrationkit/btc-migration-kit](https://github.com/btcmigrationkit/btc-migration-kit)); the same kit ships a desktop app and a CLI that prepare unsigned PSBTs to move the exposed outputs.
 
 - [readme-visual-skill](https://sagox.github.io/readme-visual-skill/) - Zero-upload README visual auditor (0-100 across 10 engineering checks) and adaptive dark/light SVG generator (1200x400 hero banners, curved DAG architecture flows, and benchmark comparison cards) compiled from zero-dependency Rust to WebAssembly (strict `connect-src 'none'`, shareable `#preset=` URL fragments). MIT open source ([github.com/sagox/readme-visual-skill](https://github.com/sagox/readme-visual-skill)); also ships as an all-harness Agent Skill, 603 KB CLI, offline MCP server, and GitHub Action.
@@ -351,6 +357,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [Qiayan TTF and OTF to WOFF2 Converter](https://tools.qiayanai.com/tools/font-to-woff2/) - Converts a TrueType or OpenType font to WOFF2 in the browser using the WebAssembly build of the WOFF2 encoder.
 
 - [PDF Bastion](https://pdfbastion.com/) - Free PDF tools in the browser, in 6 languages: merge, split, compress, sign, fill forms, redact, compare and OCR. Pages are rendered by PDFium, scans are read by Tesseract and images are re-encoded with the jSquash codecs, all compiled to WebAssembly. Files are not uploaded and no account is needed. The site is closed source; the library it runs on is open source (MIT, [GitHub](https://github.com/pdfbastion/pdfbastion)).
+
+- [Appbooks](https://oktaspot.com/appbooks/) - Turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book with CSV, Xero and QuickBooks exports. The book engine is Rust compiled to WebAssembly and runs in the browser; report files are not uploaded. Closed source. Free for one period at a time; the Year-End Pack's CSV and PDF exports cost $19 one-time.
 
 - [svg2lottie](https://svg2lottie.pages.dev/) - Compiles animated SVG + CSS `@keyframes` into deterministic Lottie v5 JSON locally in the browser using Rust compiled to WebAssembly inside a Web Worker, with timeline scrubbing, skipped-element diagnostics, and JSON download. Files never leave the device and no account is needed. MIT open source ([GitHub](https://github.com/XueHua-s/svg2lottie)); also ships as an npm package and Agent Skill.
 
@@ -399,6 +407,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [[cv.cm Image to Text] OCR in the browser with PaddleOCR's PP-OCRv6 small detection and recognition models (about 31 MB, plus a PP-OCRv5 Korean recognizer) on ONNX Runtime Web, always on the WebAssembly backend. Reads Chinese, Japanese (vertical columns too), Korean, English and other Latin-script languages, outlines each line on the picture and gives editable text; the image stays on the device, no account](https://cv.cm/en/image-to-text/)
 
 - [[The Face Report] Free browser-based face shape detector and 30+ facial proportion calculators running Google MediaPipe's 478-landmark Face Landmarker locally via WebAssembly/WebGL; photos stay on the device with zero upload and no account required](https://thefacereport.com/tools/face-shape)
+
+- [[TheFaceRatio] Runs 478-landmark MediaPipe facial geometry, face-shape classification, symmetry mirror, and 12-season OKLab color analysis locally in the browser via WebAssembly/WebGL with automatic CPU fallback and 6 languages; zero photo uploads for local measurements and no account required. Open-source MIT math package: [facial-geometry-ratios](https://github.com/soler-yang/facial-geometry-ratios)](https://thefaceratio.com/)
 
 ### Databases
 
