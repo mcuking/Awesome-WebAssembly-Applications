@@ -156,6 +156,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [MultimediaConverters](https://multimediaconverters.com/) — Free private file converters for video, audio, GIFs, images and PDFs that run on your device. Audio, video and GIF tools use FFmpeg WebAssembly (@ffmpeg/ffmpeg); PDF tools use pdf-lib and PDF.js. Selected files are processed on the device and are not sent to a conversion server. No account.
 
+- [Audio Visualizer Online](https://audiovisualizeronline.com/) — Free browser-based 3D audio visualizer and local Whisper speech-to-text transcriber powered by Web Audio API, WebGL2 shaders, WebCodecs, and ONNX Runtime WebAssembly for zero-upload MP4, RGBA Alpha MOV, GIF, and SRT/VTT/LRC export; no sign-up, no watermarks.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
