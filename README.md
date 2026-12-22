@@ -222,6 +222,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Grebe] Open-source backgammon engine compiled to WebAssembly: checker plays, cube decisions and resignations for money and match play, running in a Web Worker with no server. MIT, on npm as @backgammondb/grebe.](https://github.com/chalkstreamdev/grebe)
 
+- [[Iris Games] A browser game platform that runs each game as a WebAssembly module with no imports in a dedicated Web Worker. The host handles graphics, audio, input and peer-to-peer multiplayer.](https://games.iris.to/)
+
 ### Online Productive Tools
 
 - [[AutoCAD] AutoCAD & WebAssembly: Moving a 30 Year Code Base to the Web](https://www.infoq.com/presentations/autocad-webassembly/)
