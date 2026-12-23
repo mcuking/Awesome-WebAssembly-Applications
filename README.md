@@ -158,6 +158,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Audio Visualizer Online](https://audiovisualizeronline.com/) — Free browser-based 3D audio visualizer and local Whisper speech-to-text transcriber powered by Web Audio API, WebGL2 shaders, WebCodecs, and ONNX Runtime WebAssembly for zero-upload MP4, RGBA Alpha MOV, GIF, and SRT/VTT/LRC export; no sign-up, no watermarks.
 
+- [Cutjoy](https://devx-rgb-cmd.github.io/cutjoy/) — An [open-source](https://github.com/Devx-rgb-cmd/cutjoy) editor for videos of one person talking. It cuts pauses, filler words and repeated lines, crops to vertical and adds captions. Whisper runs on ONNX Runtime Web (WebAssembly), and WebCodecs reads and writes the video. English only. Files are not uploaded; no account.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
@@ -365,6 +367,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [svg2lottie](https://svg2lottie.pages.dev/) - Compiles animated SVG + CSS `@keyframes` into deterministic Lottie v5 JSON locally in the browser using Rust compiled to WebAssembly inside a Web Worker, with timeline scrubbing, skipped-element diagnostics, and JSON download. Files never leave the device and no account is needed. MIT open source ([GitHub](https://github.com/XueHua-s/svg2lottie)); also ships as an npm package and Agent Skill.
 
 - [GeoUnpack](https://geounpack.com/) - Free browser tool that opens Esri layer and map packages (.lpk, .lpkx, .mpk, .mpkx) and zipped file geodatabases, and converts KML, KMZ, Shapefile, GPX and GeoJSON. GDAL compiled to WebAssembly (gdal3.js) runs in a Web Worker, so files are processed on the device and never uploaded; no account. Closed source; the companion command-line tool is MIT open source ([GitHub](https://github.com/shenjiayi692-maker/esri-package-unpack)).
+
+- [Swapshot](https://devx-rgb-cmd.github.io/swapshot/) - Finds emails, names, keys and numbers in a screenshot and replaces them with made-up ones in a matching font. Text is read with Tesseract compiled to WebAssembly, so the picture is not uploaded; no account. MIT open source ([GitHub](https://github.com/Devx-rgb-cmd/swapshot)).
 
 - [ChatFerry](https://chatferry.app/guides/export-all-whatsapp-chats.html) - Exports all WhatsApp chats from an Android backup to PDF and TXT. The backup is decrypted in the browser and read with SQLite compiled to WebAssembly; the backup, key and messages are not uploaded. Closed source. Free for 5 chats, then $39 one-time.
 
