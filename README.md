@@ -366,6 +366,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [GeoUnpack](https://geounpack.com/) - Free browser tool that opens Esri layer and map packages (.lpk, .lpkx, .mpk, .mpkx) and zipped file geodatabases, and converts KML, KMZ, Shapefile, GPX and GeoJSON. GDAL compiled to WebAssembly (gdal3.js) runs in a Web Worker, so files are processed on the device and never uploaded; no account. Closed source; the companion command-line tool is MIT open source ([GitHub](https://github.com/shenjiayi692-maker/esri-package-unpack)).
 
+- [ChatFerry](https://chatferry.app/guides/export-all-whatsapp-chats.html) - Exports all WhatsApp chats from an Android backup to PDF and TXT. The backup is decrypted in the browser and read with SQLite compiled to WebAssembly; the backup, key and messages are not uploaded. Closed source. Free for 5 chats, then $39 one-time.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
