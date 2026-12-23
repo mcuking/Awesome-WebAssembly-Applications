@@ -370,6 +370,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Swapshot](https://devx-rgb-cmd.github.io/swapshot/) - Finds emails, names, keys and numbers in a screenshot and replaces them with made-up ones in a matching font. Text is read with Tesseract compiled to WebAssembly, so the picture is not uploaded; no account. MIT open source ([GitHub](https://github.com/Devx-rgb-cmd/swapshot)).
 
+- [ChatFerry](https://chatferry.app/guides/export-all-whatsapp-chats.html) - Exports all WhatsApp chats from an Android backup to PDF and TXT. The backup is decrypted in the browser and read with SQLite compiled to WebAssembly; the backup, key and messages are not uploaded. Closed source. Free for 5 chats, then $39 one-time.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
