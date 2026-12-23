@@ -493,6 +493,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Spacemesh] Spacemesh WebAssembly VM](https://medium.com/spacemesh/svm-446b106025bd)
 
+- [[Nano] nanocurrency-js - Toolkit for the Nano (XNO) cryptocurrency whose proof-of-work (Blake2b, written in C) is compiled to WebAssembly, so wallets can compute work in the browser or in Node.js](https://github.com/marvinroger/nanocurrency-js)
+
 ### Plugin System
 
 - [[Zellij] Zellij - A terminal workspace, with wasm plugin system](https://github.com/zellij-org/zellij)
