@@ -224,6 +224,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Grebe] Open-source backgammon engine compiled to WebAssembly: checker plays, cube decisions and resignations for money and match play, running in a Web Worker with no server. MIT, on npm as @backgammondb/grebe.](https://github.com/chalkstreamdev/grebe)
 
+- [Watchflank Replay Check](https://watchflank.com/replay-check/) - Free VALORANT `.vrf` replay analyzer and 2D replay clip exporter. The Rust replay parser is compiled to WebAssembly and runs in a Web Worker, so the replay is read on the device and never uploaded. Shows round-losing habits on a 2D tactical map and saves square MP4 clips; no account.
+
 ### Online Productive Tools
 
 - [[AutoCAD] AutoCAD & WebAssembly: Moving a 30 Year Code Base to the Web](https://www.infoq.com/presentations/autocad-webassembly/)
