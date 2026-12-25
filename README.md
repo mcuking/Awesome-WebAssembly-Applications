@@ -226,6 +226,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Watchflank Replay Check](https://watchflank.com/replay-check/) - Free VALORANT `.vrf` replay analyzer and 2D replay clip exporter. The Rust replay parser is compiled to WebAssembly and runs in a Web Worker, so the replay is read on the device and never uploaded. Shows round-losing habits on a 2D tactical map and saves square MP4 clips; no account.
 
+- [VIRO](https://littledungeons.github.io/viro/) - 3D swarm game written in Rust with wgpu and compiled to WebAssembly. You steer an infection through a toy city while WebGPU compute shaders move the crowd. The first city is a free demo without an account; the full game is paid and closed source.
+
 ### Online Productive Tools
 
 - [[AutoCAD] AutoCAD & WebAssembly: Moving a 30 Year Code Base to the Web](https://www.infoq.com/presentations/autocad-webassembly/)
