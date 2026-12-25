@@ -453,6 +453,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[OpenFLUME] Open-source thermo-fluid network simulator for engineers that runs entirely in the browser, with real-fluid properties from CoolProp compiled to WebAssembly; the same solver is also available as a Python package (pip install openflume). Source: github.com/OpenFLUME/OpenFLUME](https://openflume.github.io/OpenFLUME/)
 
+- [[OpenFlux] Open-source power-system simulator that runs in the browser: AC and DC power flow, outage screening and voltage-collapse curves, with a Rust engine compiled to WebAssembly. Source: github.com/d1ff1cult0/OpenFlux](https://openflux.eu/engineer/grid)
+
 ### Code Protect
 
 - [[JSVMP] 基于 WebAssembly 的 JavaScript 代码虚拟化保护方法研究与实现](https://www.docin.com/p-2280105277.html)
