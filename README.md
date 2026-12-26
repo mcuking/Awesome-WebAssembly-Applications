@@ -240,6 +240,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[PDFOnce] Privacy-first suite of 48 browser-local PDF tools (edit, merge, compress, sign, redact, OCR) running client-side via WebAssembly/JS with zero file uploads](https://pdfonce.app/)
 
+- [[SlidePeel] Turn selected text in slide screenshots into editable PowerPoint text boxes. Tesseract.js runs English and Simplified Chinese OCR locally in the browser using WebAssembly.](https://zuythu3-sudo.github.io/slidepeel/?demo=date)
+
 - [[Jupyter] JupyterLite: Jupyter ❤️ WebAssembly ❤️ Python](https://blog.jupyter.org/jupyterlite-jupyter-%EF%B8%8F-webassembly-%EF%B8%8F-python-f6e2e41ab3fa)
 
 - [[Pyodide] Pyodide: Bringing the scientific Python stack to the browser](https://hacks.mozilla.org/2019/04/pyodide-bringing-the-scientific-python-stack-to-the-browser/)
