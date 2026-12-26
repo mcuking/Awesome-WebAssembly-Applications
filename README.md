@@ -441,6 +441,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[KubeStellar Console] AI-powered multi-cluster Kubernetes dashboard using SQLite WASM for persistent client-side caching](https://github.com/kubestellar/console)
 
+- [[skydive_worker practice desk] Try a Mac work queue in a browser tab. Pyodide runs the Python and SQLite backend in a Web Worker so you can handle a changed deadline, reply in two simulated chats and save a session memory.](https://octer-ai.github.io/skydive_worker/desk/)
+
 ### Scientific Calculator
 
 - [[kalker] Kallker is a feature-rich scientific calculator that runs in the browser](https://kalker.strct.net/)
