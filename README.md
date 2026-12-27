@@ -160,6 +160,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Cutjoy](https://devx-rgb-cmd.github.io/cutjoy/) — An [open-source](https://github.com/Devx-rgb-cmd/cutjoy) editor for videos of one person talking. It cuts pauses, filler words and repeated lines, crops to vertical and adds captions. Whisper runs on ONNX Runtime Web (WebAssembly), and WebCodecs reads and writes the video. English only. Files are not uploaded; no account.
 
+- [CleanVideoSound](https://cleanvideosound.com/) — Browser-local video audio toolkit built on single-thread FFmpeg.wasm (`@ffmpeg/core@0.12.10`, no SharedArrayBuffer/COOP required) and Web Audio API: mute video (`-c:v copy -an`), extract 16-bit WAV, lossless MP4 audio-video merge (`-c:v copy`), and silence detection all run 100% locally for free with zero file upload and no sign-up (optional cloud AI background-music separation is available on the main studio).
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
