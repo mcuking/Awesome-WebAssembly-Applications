@@ -230,6 +230,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 ### Online Productive Tools
 
+- [Brakvo](https://brakvo.pages.dev/)— Brakvo creates, not loads: ES/EN programming in the browser, 1,506 libraries, complete character in 0.066MB. Free to view, free profile.
+
 - [[AutoCAD] AutoCAD & WebAssembly: Moving a 30 Year Code Base to the Web](https://www.infoq.com/presentations/autocad-webassembly/)
 
 - [[StackBlitz] Introducing WebContainers: Run Node.js natively in your browser](https://blog.stackblitz.com/posts/introducing-webcontainers/)
