@@ -382,6 +382,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [SQL Forensics](https://sql-forensics.pages.dev/) - Browser-native PostgreSQL incident forensics lab that runs real PostgreSQL (PGlite/WebAssembly) in the browser to diagnose and repair production incidents, with no setup or signup. MIT open source ([GitHub](https://github.com/Vardgo-com/sql-forensics)).
 
+- [Vint](https://nycolazsec.github.io/vint/) - Network and firewall assistant that computes subnets, firewall rules (simulated before they are shown), port-scan readings and network diagrams. Its Python engines run on CPython compiled to WebAssembly (Pyodide) in a Web Worker; nothing typed is sent, no account. AGPL-3.0 open source ([GitHub](https://github.com/NycolazSec/vint)).
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
