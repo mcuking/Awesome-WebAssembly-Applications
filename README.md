@@ -382,7 +382,7 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [SQL Forensics](https://sql-forensics.pages.dev/) - Browser-native PostgreSQL incident forensics lab that runs real PostgreSQL (PGlite/WebAssembly) in the browser to diagnose and repair production incidents, with no setup or signup. MIT open source ([GitHub](https://github.com/Vardgo-com/sql-forensics)).
 
-- [[miuAgent] Browser-local DeepSeek Harness workspace where WebAssembly powers the offline Python sandbox (Pyodide) and SQLite session store — Bash terminal, PDF rendering, OPFS workspace](https://github.com/tianshanghong/miuagent)
+- [[miuAgent] Browser-local DeepSeek Harness workspace: WebAssembly-powered offline Python sandbox (Pyodide) and SQLite session store, plus Bash terminal, PDF rendering, OPFS workspace](https://github.com/tianshanghong/miuagent)
 
 ### Machine Learning
 
