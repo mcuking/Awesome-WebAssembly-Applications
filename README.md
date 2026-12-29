@@ -26,6 +26,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Darkly](https://demo.darkly.art) — An [open-source](https://github.com/darkly-art/darkly), WebGPU-powered photo editor and paint program for digital artists, written in Rust + WebAssembly.
 
+- [BrushCue](https://www.brushcue.com) — Free browser-based photo editor and 600+ image tools, powered by a Rust graph engine compiled to WebAssembly and rendered with wgpu (WebGPU, with WebGL2 support). Standard tools process images locally; no login or watermarks.
+
 - [LogiSheets](https://www.logisheets.com/) — An [open-source](https://github.com/logisky/LogiSheets), canvas-powered online spreadsheet application.
 
 - [Remove Audio](https://remove-audio.com) — Strip audio from video files in the browser using WebAssembly and FFmpeg.wasm. No uploads, no account. Batch up to 20 files.
