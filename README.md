@@ -166,6 +166,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [FreeAIClipping](https://freeaiclipping.net/tools/video-compressor) — Free browser-local video toolkit built on WebCodecs and WebAssembly encoders: compress videos to exact MB targets (10/25/50 MB for Discord and email), clip long videos into 9:16 Shorts with 4-corner facecam split, remove silence, extract PNG/JPG frames, and burn SRT/VTT subtitles, backed by [open-source benchmarks](https://github.com/cherryyan1987/browser-video-local-benchmark). Files never leave the browser; no sign-up, no watermark.
 
+- [TinyGIF](https://tinygif.app) — Free browser-local GIF compressor, emote resizer, and converter powered by WebAssembly (`gifsicle` and `ffmpeg.wasm`). Supports one-click size targets (128 KB, 256 KB, 512 KB, 1 MB, 10 MB) for Discord, Twitch, Kick, Slack, and Steam, plus Video/WebP/APNG to GIF and GIF to MP4. All processing runs on-device with no file uploads and no sign-up.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
