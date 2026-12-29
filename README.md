@@ -244,6 +244,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Grainfall](https://snoopyzak.itch.io/grainfall) - Open-source (MIT) falling-sand sandbox whose simulation is written in C++20 and compiled to a 55 KB WebAssembly module: 20 elements that react with each other, and worlds that can be shared as a link. Source: [github.com/snoopyzak/grainfall](https://github.com/snoopyzak/grainfall).
 
+- [itwalks Robot Dog](https://abdumutalipabay0.github.io/itwalks/) - Throw a ball at a robot dog and see whether it keeps its feet. MuJoCo, the physics engine from Google DeepMind, runs in the page as WebAssembly and computes the dog live, with no server. The dog is a free project to 3D-print with hobby servos: scroll, and it comes apart into its parts. MIT, source: github.com/abdumutalipabay0/itwalks
+
 ### Online Productive Tools
 
 - [[AutoCAD] AutoCAD & WebAssembly: Moving a 30 Year Code Base to the Web](https://www.infoq.com/presentations/autocad-webassembly/)
