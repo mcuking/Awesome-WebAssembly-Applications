@@ -168,6 +168,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [TinyGIF](https://tinygif.app) — Free browser-local GIF compressor, emote resizer, and converter powered by WebAssembly (`gifsicle` and `ffmpeg.wasm`). Supports one-click size targets (128 KB, 256 KB, 512 KB, 1 MB, 10 MB) for Discord, Twitch, Kick, Slack, and Steam, plus Video/WebP/APNG to GIF and GIF to MP4. All processing runs on-device with no file uploads and no sign-up.
 
+- [CleanVideoSound](https://cleanvideosound.com/) - Mute a video, extract a WAV, replace a soundtrack or find quiet sections locally with FFmpeg.wasm and the Web Audio API. Compatible video streams are copied without re-encoding. Full-length speech separation sends the extracted audio online.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
