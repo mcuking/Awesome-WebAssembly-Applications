@@ -242,6 +242,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Blood Games] 20 small arcade games with 100 levels each, written in Blood and compiled to WebAssembly. All pictures and music are made in code.](https://blood-games.pranavdhabale.workers.dev)
 
+- [Grainfall](https://snoopyzak.itch.io/grainfall) - Open-source (MIT) falling-sand sandbox whose simulation is written in C++20 and compiled to a 55 KB WebAssembly module: 20 elements that react with each other, and worlds that can be shared as a link. Source: [github.com/snoopyzak/grainfall](https://github.com/snoopyzak/grainfall).
+
 ### Online Productive Tools
 
 - [[AutoCAD] AutoCAD & WebAssembly: Moving a 30 Year Code Base to the Web](https://www.infoq.com/presentations/autocad-webassembly/)
