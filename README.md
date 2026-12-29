@@ -523,6 +523,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Cosmonic] Cosmonic - Imagine. Create. Scale.](https://cosmonic.com/)
 
+- [[url-shortner-go-wasm] 6-7 Hours of Go Wasm and Cloudflare Worker](https://blog.prdai.dev/posts/2026-02-07-7-hours-of-go-wasm-and-cloudflare-worker/)
+
 ### IoT
 
 - [[天猫精灵] 基于 WebAssembly 的 AIoT 应用框架实践](https://mp.weixin.qq.com/s/-7K2XpVFrZ2R3Wdwtc8GXw)
