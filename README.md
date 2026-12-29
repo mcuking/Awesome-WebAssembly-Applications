@@ -26,6 +26,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Darkly](https://demo.darkly.art) — An [open-source](https://github.com/darkly-art/darkly), WebGPU-powered photo editor and paint program for digital artists, written in Rust + WebAssembly.
 
+- [BrushCue](https://www.brushcue.com) — Free browser-based photo editor and 600+ image tools, powered by a Rust graph engine compiled to WebAssembly and rendered with wgpu (WebGPU, with WebGL2 support). Standard tools process images locally; no login or watermarks.
+
 - [LogiSheets](https://www.logisheets.com/) — An [open-source](https://github.com/logisky/LogiSheets), canvas-powered online spreadsheet application.
 
 - [Remove Audio](https://remove-audio.com) — Strip audio from video files in the browser using WebAssembly and FFmpeg.wasm. No uploads, no account. Batch up to 20 files.
@@ -241,6 +243,10 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [Not Today](https://not-today-cat.pages.dev/) - Free 3D cat game: you are the house cat, and your human has the medicine. The whole game and its engine (fur, light, animation, rules) are written in Rust, compiled to WebAssembly and drawn with WebGPU through wgpu. Two chapters, no account, closed source. Needs Chrome, Edge or Safari 26; best on a computer.
 
 - [[Blood Games] 20 small arcade games with 100 levels each, written in Blood and compiled to WebAssembly. All pictures and music are made in code.](https://blood-games.pranavdhabale.workers.dev)
+
+- [Grainfall](https://snoopyzak.itch.io/grainfall) - Open-source (MIT) falling-sand sandbox whose simulation is written in C++20 and compiled to a 55 KB WebAssembly module: 20 elements that react with each other, and worlds that can be shared as a link. Source: [github.com/snoopyzak/grainfall](https://github.com/snoopyzak/grainfall).
+
+- [itwalks Robot Dog](https://abdumutalipabay0.github.io/itwalks/) - Throw a ball at a robot dog and see whether it keeps its feet. MuJoCo, the physics engine from Google DeepMind, runs in the page as WebAssembly and computes the dog live, with no server. The dog is a free project to 3D-print with hobby servos: scroll, and it comes apart into its parts. MIT, source: github.com/abdumutalipabay0/itwalks
 
 - [[Iris Games] A browser game platform that runs each game as a WebAssembly module with no imports in a dedicated Web Worker. The host handles graphics, audio, input and peer-to-peer multiplayer.](https://games.iris.to/)
 
