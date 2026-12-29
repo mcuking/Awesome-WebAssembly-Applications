@@ -53,6 +53,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [BatchSet](https://batchset.com/tools/heic-to-jpg) — Batch image converter, compressor and resizer that runs in the browser. iPhone HEIC photos are decoded with libheif compiled to WebAssembly, so files stay on the device. Free tools need no account.
 
+- [HeicJet](https://heicjet.com/heic-to-jpg/) — Converts HEIC photos to JPG in a Web Worker using libheif compiled to WebAssembly. Processes up to 20 photos per batch locally in the browser.
+
 - [Offline GIF Editor](https://offlinegifeditor.com/) — Zero-upload browser GIF studio powered by `gifsicle-wasm` (WebAssembly) for one-click Discord 256 KB / Slack 128 KiB compression, background removal, cropping, merging, and WebCodecs MP4/APNG export (plus [open-source GIF89a alpha toolkit](https://github.com/soler-yang/gif89a-alpha-budget-kit)).
 
 - [FormatBay](https://formatbay.com) — Free browser-based file tools: HEIC to JPG with libheif (WebAssembly), MP3 export with LAME (WebAssembly), portrait background removal with MODNet on ONNX Runtime Web, plus video compression and trimming with WebCodecs and PDF merge, split, sign and PDF to Word with pdf.js and pdf-lib. Files never leave the device; no account.
