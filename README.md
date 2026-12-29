@@ -53,6 +53,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [BatchSet](https://batchset.com/tools/heic-to-jpg) — Batch image converter, compressor and resizer that runs in the browser. iPhone HEIC photos are decoded with libheif compiled to WebAssembly, so files stay on the device. Free tools need no account.
 
+- [HeicJet](https://heicjet.com/heic-to-jpg/) — Converts HEIC photos to JPG in a Web Worker using libheif compiled to WebAssembly. Processes up to 20 photos per batch locally in the browser.
+
 - [Offline GIF Editor](https://offlinegifeditor.com/) — Zero-upload browser GIF studio powered by `gifsicle-wasm` (WebAssembly) for one-click Discord 256 KB / Slack 128 KiB compression, background removal, cropping, merging, and WebCodecs MP4/APNG export (plus [open-source GIF89a alpha toolkit](https://github.com/soler-yang/gif89a-alpha-budget-kit)).
 
 - [FormatBay](https://formatbay.com) — Free browser-based file tools: HEIC to JPG with libheif (WebAssembly), MP3 export with LAME (WebAssembly), portrait background removal with MODNet on ONNX Runtime Web, plus video compression and trimming with WebCodecs and PDF merge, split, sign and PDF to Word with pdf.js and pdf-lib. Files never leave the device; no account.
@@ -160,6 +162,14 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Cutjoy](https://devx-rgb-cmd.github.io/cutjoy/) — An [open-source](https://github.com/Devx-rgb-cmd/cutjoy) editor for videos of one person talking. It cuts pauses, filler words and repeated lines, crops to vertical and adds captions. Whisper runs on ONNX Runtime Web (WebAssembly), and WebCodecs reads and writes the video. English only. Files are not uploaded; no account.
 
+- [GustKit](https://gustkit.com/) — Free file tools for the browser. Transcription runs Whisper on ONNX Runtime Web, with WebGPU or WebAssembly, and the audio and video tools cut, join and convert with FFmpeg.wasm. Audio and video files are not uploaded; no account. Closed source.
+
+- [FreeAIClipping](https://freeaiclipping.net/tools/video-compressor) — Free browser-local video toolkit built on WebCodecs and WebAssembly encoders: compress videos to exact MB targets (10/25/50 MB for Discord and email), clip long videos into 9:16 Shorts with 4-corner facecam split, remove silence, extract PNG/JPG frames, and burn SRT/VTT subtitles, backed by [open-source benchmarks](https://github.com/cherryyan1987/browser-video-local-benchmark). Files never leave the browser; no sign-up, no watermark.
+
+- [TinyGIF](https://tinygif.app) — Free browser-local GIF compressor, emote resizer, and converter powered by WebAssembly (`gifsicle` and `ffmpeg.wasm`). Supports one-click size targets (128 KB, 256 KB, 512 KB, 1 MB, 10 MB) for Discord, Twitch, Kick, Slack, and Steam, plus Video/WebP/APNG to GIF and GIF to MP4. All processing runs on-device with no file uploads and no sign-up.
+
+- [CleanVideoSound](https://cleanvideosound.com/) - Mute a video, extract a WAV, replace a soundtrack or find quiet sections locally with FFmpeg.wasm and the Web Audio API. Compatible video streams are copied without re-encoding. Full-length speech separation sends the extracted audio online.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
@@ -183,6 +193,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [[Motion SDK] Open-source 3D engine in Rust on wgpu, compiled to WebAssembly, rendering typed TypeScript scenes on WebGPU or WebGL2 in the browser. Every demo is a live, playable scene.](https://motionsdk.dev/demos)
 
 - [[EdgeDepth Terminal] Replay crypto order books and trades in the browser with an open-source C++ terminal compiled to WebAssembly.](https://edgedepth.com/open-source)
+
+- [[FoldBase] Fold a paper airplane in the browser: a Rust geometry kernel in WebAssembly works out the layers, mass and balance point after every fold](https://foldbase.net/fold)
 
 ### Games
 
@@ -227,6 +239,10 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [Watchflank Replay Check](https://watchflank.com/replay-check/) - Free VALORANT `.vrf` replay analyzer and 2D replay clip exporter. The Rust replay parser is compiled to WebAssembly and runs in a Web Worker, so the replay is read on the device and never uploaded. Shows round-losing habits on a 2D tactical map and saves square MP4 clips; no account.
 
 - [Not Today](https://not-today-cat.pages.dev/) - Free 3D cat game: you are the house cat, and your human has the medicine. The whole game and its engine (fur, light, animation, rules) are written in Rust, compiled to WebAssembly and drawn with WebGPU through wgpu. Two chapters, no account, closed source. Needs Chrome, Edge or Safari 26; best on a computer.
+
+- [[Blood Games] 20 small arcade games with 100 levels each, written in Blood and compiled to WebAssembly. All pictures and music are made in code.](https://blood-games.pranavdhabale.workers.dev)
+
+- [Grainfall](https://snoopyzak.itch.io/grainfall) - Open-source (MIT) falling-sand sandbox whose simulation is written in C++20 and compiled to a 55 KB WebAssembly module: 20 elements that react with each other, and worlds that can be shared as a link. Source: [github.com/snoopyzak/grainfall](https://github.com/snoopyzak/grainfall).
 
 - [itwalks Robot Dog](https://abdumutalipabay0.github.io/itwalks/) - Throw a ball at a robot dog and see whether it keeps its feet. MuJoCo, the physics engine from Google DeepMind, runs in the page as WebAssembly and computes the dog live, with no server. The dog is a free project to 3D-print with hobby servos: scroll, and it comes apart into its parts. MIT, source: github.com/abdumutalipabay0/itwalks
 
@@ -384,6 +400,12 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [SQL Forensics](https://sql-forensics.pages.dev/) - Browser-native PostgreSQL incident forensics lab that runs real PostgreSQL (PGlite/WebAssembly) in the browser to diagnose and repair production incidents, with no setup or signup. MIT open source ([GitHub](https://github.com/Vardgo-com/sql-forensics)).
 
+- [Neuramance Formal Compliance Playground](https://neuramancehq.github.io/formal-compliance-cli/) - Browser-local compliance and accounting verification playground executing 7 freestanding 0-import Idris 2 Wasm64 kernels (IRS 1099, CMS-0057-F FHIR, OSHA 300A, EU CRA, EU AI Act, SEC XBRL, and Stripe entitlements) via WebAssembly with zero data egress and no account. MIT open source ([GitHub](https://github.com/NeuramanceHQ/formal-compliance-cli)).
+
+- [Vint](https://nycolazsec.github.io/vint/) - Network and firewall assistant that computes subnets, firewall rules (simulated before they are shown), port-scan readings and network diagrams. Its Python engines run on CPython compiled to WebAssembly (Pyodide) in a Web Worker; nothing typed is sent, no account. AGPL-3.0 open source ([GitHub](https://github.com/NycolazSec/vint)).
+
+- [[miuAgent] Browser-local DeepSeek Harness workspace: WebAssembly-powered offline Python sandbox (Pyodide) and SQLite session store, plus Bash terminal, PDF rendering, OPFS workspace](https://github.com/tianshanghong/miuagent)
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
@@ -448,6 +470,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [[Tokamak] SwiftUI-compatible framework for building browser apps with WebAssembly and native apps for other platforms](https://github.com/TokamakUI/Tokamak)
 
 - [[KubeStellar Console] AI-powered multi-cluster Kubernetes dashboard using SQLite WASM for persistent client-side caching](https://github.com/kubestellar/console)
+
+- [[skydive_worker practice desk] Try a Mac work queue in a browser tab. Pyodide runs the Python and SQLite backend in a Web Worker so you can handle a changed deadline, reply in two simulated chats and save a session memory.](https://octer-ai.github.io/skydive_worker/desk/)
 
 ### Scientific Calculator
 
