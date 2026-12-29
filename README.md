@@ -164,6 +164,7 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [GustKit](https://gustkit.com/) — Free file tools for the browser. Transcription runs Whisper on ONNX Runtime Web, with WebGPU or WebAssembly, and the audio and video tools cut, join and convert with FFmpeg.wasm. Audio and video files are not uploaded; no account. Closed source.
 
+- [FreeAIClipping](https://freeaiclipping.net/tools/video-compressor) — Free browser-local video toolkit built on WebCodecs and WebAssembly encoders: compress videos to exact MB targets (10/25/50 MB for Discord and email), clip long videos into 9:16 Shorts with 4-corner facecam split, remove silence, extract PNG/JPG frames, and burn SRT/VTT subtitles, backed by [open-source benchmarks](https://github.com/cherryyan1987/browser-video-local-benchmark). Files never leave the browser; no sign-up, no watermark.
 
 ### Visualization
 
