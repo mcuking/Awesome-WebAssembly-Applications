@@ -250,6 +250,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Iris Games] A browser game platform that runs each game as a WebAssembly module with no imports in a dedicated Web Worker. The host handles graphics, audio, input and peer-to-peer multiplayer.](https://games.iris.to/)
 
+- [[Keypad Era] Unofficial AI-assisted Godot ports of old Chinese Java phone games, exported to WebAssembly and playable in the browser, with bug fixes and new content. The builds include the original game assets; the port source is not published.](https://xianliflc.github.io/java_port_games/index.en.html)
+
 ### Online Productive Tools
 
 - [[AutoCAD] AutoCAD & WebAssembly: Moving a 30 Year Code Base to the Web](https://www.infoq.com/presentations/autocad-webassembly/)
