@@ -252,7 +252,7 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Zadely Browser Ports] Curated directory of classic PC and console engines compiled to WebAssembly and playable in the browser with COOP/COEP SharedArrayBuffer isolation, Gamepad API support, and bring-your-own-data setup notes (Quake, Half-Life, OpenTTD, Diablo, Daggerfall, Vice City, and more).](https://zadely.com/browser-ports/)
 
-- [[Keypad Era] Unofficial AI-assisted Godot ports of old Java phone games, exported to WebAssembly and playable in the browser, with bug fixes and new content. The builds include the original game assets; the port source is not published.](https://xianliflc.github.io/java_port_games/index.en.html)
+- [[Keypad Era] Unofficial AI-assisted Godot ports of old Java phone games, exported to WebAssembly and playable in the browser, with bug fixes and new content. More languages are planned. The builds include the original game assets; the port source is not published.](https://xianliflc.github.io/java_port_games/index.en.html)
 
 ### Online Productive Tools
 
