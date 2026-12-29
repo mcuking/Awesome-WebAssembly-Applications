@@ -250,6 +250,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Iris Games] A browser game platform that runs each game as a WebAssembly module with no imports in a dedicated Web Worker. The host handles graphics, audio, input and peer-to-peer multiplayer.](https://games.iris.to/)
 
+- [[Zadely Browser Ports] Curated directory of classic PC and console engines compiled to WebAssembly and playable in the browser with COOP/COEP SharedArrayBuffer isolation, Gamepad API support, and bring-your-own-data setup notes (Quake, Half-Life, OpenTTD, Diablo, Daggerfall, Vice City, and more).](https://zadely.com/browser-ports/)
+
 ### Online Productive Tools
 
 - [[AutoCAD] AutoCAD & WebAssembly: Moving a 30 Year Code Base to the Web](https://www.infoq.com/presentations/autocad-webassembly/)
