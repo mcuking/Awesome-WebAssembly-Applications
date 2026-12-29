@@ -53,6 +53,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [BatchSet](https://batchset.com/tools/heic-to-jpg) — Batch image converter, compressor and resizer that runs in the browser. iPhone HEIC photos are decoded with libheif compiled to WebAssembly, so files stay on the device. Free tools need no account.
 
+- [HeicJet](https://heicjet.com/heic-to-jpg/) — Converts HEIC photos to JPG in a Web Worker using libheif compiled to WebAssembly. Processes up to 20 photos per batch locally in the browser.
+
 - [Offline GIF Editor](https://offlinegifeditor.com/) — Zero-upload browser GIF studio powered by `gifsicle-wasm` (WebAssembly) for one-click Discord 256 KB / Slack 128 KiB compression, background removal, cropping, merging, and WebCodecs MP4/APNG export (plus [open-source GIF89a alpha toolkit](https://github.com/soler-yang/gif89a-alpha-budget-kit)).
 
 - [FormatBay](https://formatbay.com) — Free browser-based file tools: HEIC to JPG with libheif (WebAssembly), MP3 export with LAME (WebAssembly), portrait background removal with MODNet on ONNX Runtime Web, plus video compression and trimming with WebCodecs and PDF merge, split, sign and PDF to Word with pdf.js and pdf-lib. Files never leave the device; no account.
@@ -62,6 +64,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [Keynou](https://keynou.com) — Free browser-based media and file toolkit: video conversion/compression, audio conversion, PDF compression and image tools running on FFmpeg.wasm and client-side libraries. Files are processed entirely in the browser; no sign-up, no watermarks.
 
 - [EmoteSize](https://emotesize.com/) — Free in-browser Rust/WebAssembly image, GIF, APNG, Lottie, and PDF tools with zero server uploads.
+
+- [NeverUpload](https://neverupload.ai/tools) — Free browser tools that convert and trim video and audio, transcribe speech, redact PDFs and remove photo metadata. MP3, AAC and FLAC encoding uses Mediabunny's WebAssembly encoders, and speech recognition runs on ONNX Runtime Web. Files are processed on the device and are not uploaded. One file at a time works without an account; batches need a free sign-in.
 
 - [[Photoshop] Photoshop's journey to the web](https://web.dev/ps-on-the-web/)
 
@@ -154,6 +158,18 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [MultimediaConverters](https://multimediaconverters.com/) — Free private file converters for video, audio, GIFs, images and PDFs that run on your device. Audio, video and GIF tools use FFmpeg WebAssembly (@ffmpeg/ffmpeg); PDF tools use pdf-lib and PDF.js. Selected files are processed on the device and are not sent to a conversion server. No account.
 
+- [Audio Visualizer Online](https://audiovisualizeronline.com/) — Free browser-based 3D audio visualizer and local Whisper speech-to-text transcriber powered by Web Audio API, WebGL2 shaders, WebCodecs, and ONNX Runtime WebAssembly for zero-upload MP4, RGBA Alpha MOV, GIF, and SRT/VTT/LRC export; no sign-up, no watermarks.
+
+- [Cutjoy](https://devx-rgb-cmd.github.io/cutjoy/) — An [open-source](https://github.com/Devx-rgb-cmd/cutjoy) editor for videos of one person talking. It cuts pauses, filler words and repeated lines, crops to vertical and adds captions. Whisper runs on ONNX Runtime Web (WebAssembly), and WebCodecs reads and writes the video. English only. Files are not uploaded; no account.
+
+- [GustKit](https://gustkit.com/) — Free file tools for the browser. Transcription runs Whisper on ONNX Runtime Web, with WebGPU or WebAssembly, and the audio and video tools cut, join and convert with FFmpeg.wasm. Audio and video files are not uploaded; no account. Closed source.
+
+- [FreeAIClipping](https://freeaiclipping.net/tools/video-compressor) — Free browser-local video toolkit built on WebCodecs and WebAssembly encoders: compress videos to exact MB targets (10/25/50 MB for Discord and email), clip long videos into 9:16 Shorts with 4-corner facecam split, remove silence, extract PNG/JPG frames, and burn SRT/VTT subtitles, backed by [open-source benchmarks](https://github.com/cherryyan1987/browser-video-local-benchmark). Files never leave the browser; no sign-up, no watermark.
+
+- [TinyGIF](https://tinygif.app) — Free browser-local GIF compressor, emote resizer, and converter powered by WebAssembly (`gifsicle` and `ffmpeg.wasm`). Supports one-click size targets (128 KB, 256 KB, 512 KB, 1 MB, 10 MB) for Discord, Twitch, Kick, Slack, and Steam, plus Video/WebP/APNG to GIF and GIF to MP4. All processing runs on-device with no file uploads and no sign-up.
+
+- [CleanVideoSound](https://cleanvideosound.com/) - Mute a video, extract a WAV, replace a soundtrack or find quiet sections locally with FFmpeg.wasm and the Web Audio API. Compatible video streams are copied without re-encoding. Full-length speech separation sends the extracted audio online.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
@@ -175,6 +191,10 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [Seed Map Viewer](https://seedmapviewer.com/) — A Minecraft seed map running the cubiomes world-generation engine compiled to WebAssembly, entirely in the browser: biome maps for all three dimensions, plus village, structure and slime-chunk finders for any seed. Free, no signup.
 
 - [[Motion SDK] Open-source 3D engine in Rust on wgpu, compiled to WebAssembly, rendering typed TypeScript scenes on WebGPU or WebGL2 in the browser. Every demo is a live, playable scene.](https://motionsdk.dev/demos)
+
+- [[EdgeDepth Terminal] Replay crypto order books and trades in the browser with an open-source C++ terminal compiled to WebAssembly.](https://edgedepth.com/open-source)
+
+- [[FoldBase] Fold a paper airplane in the browser: a Rust geometry kernel in WebAssembly works out the layers, mass and balance point after every fold](https://foldbase.net/fold)
 
 ### Games
 
@@ -216,6 +236,12 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Grebe] Open-source backgammon engine compiled to WebAssembly: checker plays, cube decisions and resignations for money and match play, running in a Web Worker with no server. MIT, on npm as @backgammondb/grebe.](https://github.com/chalkstreamdev/grebe)
 
+- [Watchflank Replay Check](https://watchflank.com/replay-check/) - Free VALORANT `.vrf` replay analyzer and 2D replay clip exporter. The Rust replay parser is compiled to WebAssembly and runs in a Web Worker, so the replay is read on the device and never uploaded. Shows round-losing habits on a 2D tactical map and saves square MP4 clips; no account.
+
+- [Not Today](https://not-today-cat.pages.dev/) - Free 3D cat game: you are the house cat, and your human has the medicine. The whole game and its engine (fur, light, animation, rules) are written in Rust, compiled to WebAssembly and drawn with WebGPU through wgpu. Two chapters, no account, closed source. Needs Chrome, Edge or Safari 26; best on a computer.
+
+- [[Blood Games] 20 small arcade games with 100 levels each, written in Blood and compiled to WebAssembly. All pictures and music are made in code.](https://blood-games.pranavdhabale.workers.dev)
+
 - [[Iris Games] A browser game platform that runs each game as a WebAssembly module with no imports in a dedicated Web Worker. The host handles graphics, audio, input and peer-to-peer multiplayer.](https://games.iris.to/)
 
 ### Online Productive Tools
@@ -229,6 +255,10 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [[PDFArenaArc] 100% private in-browser PDF productivity suite (compress, merge, split, redact) running entirely client-side via WebAssembly with zero server uploads](https://pdfarenaarc.com)
 
 - [[OrigamiTools] Free, ad-free suite of 75 browser-local file tools (PDF, image, OCR, audio/video, and DuckDB-WASM SQL) with a UI in 20 languages using WebAssembly, Web Workers, and client-side ONNX Runtime, paired with MIT-licensed privacy-audit and PDF redaction verifiers on GitHub.](https://origamitools.com)
+
+- [[PDFOnce] Privacy-first suite of 48 browser-local PDF tools (edit, merge, compress, sign, redact, OCR) running client-side via WebAssembly/JS with zero file uploads](https://pdfonce.app/)
+
+- [[SlidePeel] Turn selected text in slide screenshots into editable PowerPoint text boxes. Tesseract.js runs English and Simplified Chinese OCR locally in the browser using WebAssembly.](https://zuythu3-sudo.github.io/slidepeel/?demo=date)
 
 - [[Jupyter] JupyterLite: Jupyter ❤️ WebAssembly ❤️ Python](https://blog.jupyter.org/jupyterlite-jupyter-%EF%B8%8F-webassembly-%EF%B8%8F-python-f6e2e41ab3fa)
 
@@ -260,7 +290,7 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - Gee runs [CSV and JSON queries](https://gee.app/tools/local-csv-sql-explorer/) with SQLite Wasm, [image OCR](https://gee.app/tools/image-ocr/) with Tesseract.js, and [audio transcription](https://gee.app/tools/local-transcription/) with Whisper via Transformers.js (WebGPU or Wasm). All three process files in the browser with zero file uploads.
 
-- [DBConvert Data Viewers](https://streams.dbconvert.com/parquet-viewer) - Free browser-based viewers for Parquet, [JSONL/NDJSON](https://streams.dbconvert.com/jsonl-viewer) and [SQLite](https://streams.dbconvert.com/sqlite-viewer) files. DuckDB-WASM runs the Parquet and JSONL queries and the official sqlite-wasm build reads the databases, all inside the tab: the file is opened through a browser file handle and never uploaded. Read-only (SELECT), no install, no account.
+- [DBConvert Data Viewers](https://streams.dbconvert.com/mdf-viewer) - Free browser-based viewers for SQL Server [.mdf and .bak files](https://streams.dbconvert.com/mdf-viewer), [Access](https://streams.dbconvert.com/mdb-viewer), [DuckDB](https://streams.dbconvert.com/duckdb-viewer), [Parquet](https://streams.dbconvert.com/parquet-viewer), [Avro](https://streams.dbconvert.com/avro-viewer), [JSONL/NDJSON](https://streams.dbconvert.com/jsonl-viewer), [DBF](https://streams.dbconvert.com/dbf-viewer), [SQLite](https://streams.dbconvert.com/sqlite-viewer) and [PostgreSQL dumps](https://streams.dbconvert.com/postgresql-dump-viewer). DuckDB-WASM runs the SQL, the official sqlite-wasm build reads SQLite and PGlite (PostgreSQL in WebAssembly) loads the dumps, all inside the tab: files are never uploaded. SQL Server files open without SQL Server. No install, no account.
 
 - [Anki to CSV](https://bsw1223good.github.io/anki-to-csv/) - Free, open-source browser tool that exports notes from Anki .apkg and .colpkg packages, including newer package formats, as CSV files. Uses SQLite compiled to WebAssembly (sql.js) to read collection databases locally. Files are not uploaded; no account required. MIT license.
 
@@ -344,6 +374,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [thinkxray](https://sagox.github.io/thinkxray/) - Zero-LLM, zero-upload AI reasoning `<think>` trace X-Ray, overthinking-loop detector, and tool-output grounding verifier compiled from zero-dependency Rust to WebAssembly (strict `connect-src 'none'`, shareable `#trace=` URL fragments). Supports DeepSeek-R1/V4, Qwen3.8, OpenAI/vLLM JSON, and Claude Code `.jsonl` transcripts. MIT open source ([github.com/sagox/thinkxray](https://github.com/sagox/thinkxray)); also ships as a 516 KB CLI, offline MCP server, and GitHub Action.
 
+- [slide-deck-skill](https://sagox.github.io/slide-deck-skill/) - Zero-upload Markdown slide deck compiler, 8-check quality auditor (0-100), and 12-theme single-file HTML5/PDF/SVG studio compiled from zero-dependency Rust to WebAssembly (strict `connect-src 'none'`, speaker notes, overview grid, live theme cycling, shareable `#deck=` URL fragments). MIT open source ([github.com/sagox/slide-deck-skill](https://github.com/sagox/slide-deck-skill)); also ships as a 566 KB CLI, all-harness Agent Skill, offline MCP server, and GitHub Action.
+
 - [BTC Migration Kit](https://btcmigrationkit.com/) - Checks Bitcoin addresses against BIP 362 in the browser: a Rust module compiled to WebAssembly tells, for each address, whether the chain already shows the public key it depends on. Open source, MIT or Apache-2.0 ([github.com/btcmigrationkit/btc-migration-kit](https://github.com/btcmigrationkit/btc-migration-kit)); the same kit ships a desktop app and a CLI that prepare unsigned PSBTs to move the exposed outputs.
 
 - [readme-visual-skill](https://sagox.github.io/readme-visual-skill/) - Zero-upload README visual auditor (0-100 across 10 engineering checks) and adaptive dark/light SVG generator (1200x400 hero banners, curved DAG architecture flows, and benchmark comparison cards) compiled from zero-dependency Rust to WebAssembly (strict `connect-src 'none'`, shareable `#preset=` URL fragments). MIT open source ([github.com/sagox/readme-visual-skill](https://github.com/sagox/readme-visual-skill)); also ships as an all-harness Agent Skill, 603 KB CLI, offline MCP server, and GitHub Action.
@@ -353,6 +385,24 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [Qiayan TTF and OTF to WOFF2 Converter](https://tools.qiayanai.com/tools/font-to-woff2/) - Converts a TrueType or OpenType font to WOFF2 in the browser using the WebAssembly build of the WOFF2 encoder.
 
 - [PDF Bastion](https://pdfbastion.com/) - Free PDF tools in the browser, in 6 languages: merge, split, compress, sign, fill forms, redact, compare and OCR. Pages are rendered by PDFium, scans are read by Tesseract and images are re-encoded with the jSquash codecs, all compiled to WebAssembly. Files are not uploaded and no account is needed. The site is closed source; the library it runs on is open source (MIT, [GitHub](https://github.com/pdfbastion/pdfbastion)).
+
+- [Appbooks](https://oktaspot.com/appbooks/) - Turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book with CSV, Xero and QuickBooks exports. The book engine is Rust compiled to WebAssembly and runs in the browser; report files are not uploaded. Closed source. Free for one period at a time; the Year-End Pack's CSV and PDF exports cost $19 one-time.
+
+- [svg2lottie](https://svg2lottie.pages.dev/) - Compiles animated SVG + CSS `@keyframes` into deterministic Lottie v5 JSON locally in the browser using Rust compiled to WebAssembly inside a Web Worker, with timeline scrubbing, skipped-element diagnostics, and JSON download. Files never leave the device and no account is needed. MIT open source ([GitHub](https://github.com/XueHua-s/svg2lottie)); also ships as an npm package and Agent Skill.
+
+- [GeoUnpack](https://geounpack.com/) - Free browser tool that opens Esri layer and map packages (.lpk, .lpkx, .mpk, .mpkx) and zipped file geodatabases, and converts KML, KMZ, Shapefile, GPX and GeoJSON. GDAL compiled to WebAssembly (gdal3.js) runs in a Web Worker, so files are processed on the device and never uploaded; no account. Closed source; the companion command-line tool is MIT open source ([GitHub](https://github.com/shenjiayi692-maker/esri-package-unpack)).
+
+- [Swapshot](https://devx-rgb-cmd.github.io/swapshot/) - Finds emails, names, keys and numbers in a screenshot and replaces them with made-up ones in a matching font. Text is read with Tesseract compiled to WebAssembly, so the picture is not uploaded; no account. MIT open source ([GitHub](https://github.com/Devx-rgb-cmd/swapshot)).
+
+- [ChatFerry](https://chatferry.app/guides/export-all-whatsapp-chats.html) - Exports all WhatsApp chats from an Android backup to PDF and TXT. The backup is decrypted in the browser and read with SQLite compiled to WebAssembly; the backup, key and messages are not uploaded. Closed source. Free for 5 chats, then $39 one-time.
+
+- [SQL Forensics](https://sql-forensics.pages.dev/) - Browser-native PostgreSQL incident forensics lab that runs real PostgreSQL (PGlite/WebAssembly) in the browser to diagnose and repair production incidents, with no setup or signup. MIT open source ([GitHub](https://github.com/Vardgo-com/sql-forensics)).
+
+- [Neuramance Formal Compliance Playground](https://neuramancehq.github.io/formal-compliance-cli/) - Browser-local compliance and accounting verification playground executing 7 freestanding 0-import Idris 2 Wasm64 kernels (IRS 1099, CMS-0057-F FHIR, OSHA 300A, EU CRA, EU AI Act, SEC XBRL, and Stripe entitlements) via WebAssembly with zero data egress and no account. MIT open source ([GitHub](https://github.com/NeuramanceHQ/formal-compliance-cli)).
+
+- [Vint](https://nycolazsec.github.io/vint/) - Network and firewall assistant that computes subnets, firewall rules (simulated before they are shown), port-scan readings and network diagrams. Its Python engines run on CPython compiled to WebAssembly (Pyodide) in a Web Worker; nothing typed is sent, no account. AGPL-3.0 open source ([GitHub](https://github.com/NycolazSec/vint)).
+
+- [[miuAgent] Browser-local DeepSeek Harness workspace: WebAssembly-powered offline Python sandbox (Pyodide) and SQLite session store, plus Bash terminal, PDF rendering, OPFS workspace](https://github.com/tianshanghong/miuagent)
 
 ### Machine Learning
 
@@ -400,6 +450,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[The Face Report] Free browser-based face shape detector and 30+ facial proportion calculators running Google MediaPipe's 478-landmark Face Landmarker locally via WebAssembly/WebGL; photos stay on the device with zero upload and no account required](https://thefacereport.com/tools/face-shape)
 
+- [[TheFaceRatio] Runs 478-landmark MediaPipe facial geometry, face-shape classification, symmetry mirror, and 12-season OKLab color analysis locally in the browser via WebAssembly/WebGL with automatic CPU fallback and 6 languages; zero photo uploads for local measurements and no account required. Open-source MIT math package: [facial-geometry-ratios](https://github.com/soler-yang/facial-geometry-ratios)](https://thefaceratio.com/)
+
 ### Databases
 
 - [[absurd-sql] A future for SQL on the web](https://jlongster.com/future-sql-web)
@@ -417,6 +469,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[KubeStellar Console] AI-powered multi-cluster Kubernetes dashboard using SQLite WASM for persistent client-side caching](https://github.com/kubestellar/console)
 
+- [[skydive_worker practice desk] Try a Mac work queue in a browser tab. Pyodide runs the Python and SQLite backend in a Web Worker so you can handle a changed deadline, reply in two simulated chats and save a session memory.](https://octer-ai.github.io/skydive_worker/desk/)
+
 ### Scientific Calculator
 
 - [[kalker] Kallker is a feature-rich scientific calculator that runs in the browser](https://kalker.strct.net/)
@@ -428,6 +482,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [[Vedaksha Playground] Private, client-side Vedic astrology chart calculator powered by a zero-data Rust/WebAssembly ephemeris; all computation stays in the browser](https://vedaksha.net/playground)
 
 - [[OpenFLUME] Open-source thermo-fluid network simulator for engineers that runs entirely in the browser, with real-fluid properties from CoolProp compiled to WebAssembly; the same solver is also available as a Python package (pip install openflume). Source: github.com/OpenFLUME/OpenFLUME](https://openflume.github.io/OpenFLUME/)
+
+- [[OpenFlux] Open-source power-system simulator that runs in the browser: AC and DC power flow, outage screening and voltage-collapse curves, with a Rust engine compiled to WebAssembly. Source: github.com/d1ff1cult0/OpenFlux](https://openflux.eu/engineer/grid)
 
 ### Code Protect
 
@@ -472,6 +528,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [[NEAR] A blockchain that runs smart contracts on a WebAssembly Virtual Machine](https://docs.near.org/docs/develop/contracts/overview)
 
 - [[Spacemesh] Spacemesh WebAssembly VM](https://medium.com/spacemesh/svm-446b106025bd)
+
+- [[Nano] nanocurrency-js - Toolkit for the Nano (XNO) cryptocurrency whose proof-of-work (Blake2b, written in C) is compiled to WebAssembly, so wallets can compute work in the browser or in Node.js](https://github.com/marvinroger/nanocurrency-js)
 
 ### Plugin System
 
