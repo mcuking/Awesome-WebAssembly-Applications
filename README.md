@@ -172,6 +172,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [CleanVideoSound](https://cleanvideosound.com/) - Mute a video, extract a WAV, replace a soundtrack or find quiet sections locally with FFmpeg.wasm and the Web Audio API. Compatible video streams are copied without re-encoding. Full-length speech separation sends the extracted audio online.
 
+- [StayLocalKit Video Compressor](https://staylocalkit.com/tools/video-compressor) — Browser-local MP4/WebM/MOV video compressor built with FFmpeg.wasm, offering target-size presets (e.g., 8 MB / 25 MB) and resolution scaling with zero server uploads or watermarks.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
