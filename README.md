@@ -256,6 +256,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Keypad Era] Unofficial AI-assisted Godot ports of old Java phone games, exported to WebAssembly and playable in the browser, with bug fixes and new content. More languages are planned. The builds include the original game assets; the port source is not published.](https://xianliflc.github.io/java_port_games/index.en.html)
 
+- [Chess Analyzer](https://chessanalyzer.org/) — Reviews chess games imported from Chess.com, Lichess, or PGN using Stockfish 18 compiled to WebAssembly, marking key turning points and explaining individual moves; free with no account.
+
 ### Online Productive Tools
 
 - [[AutoCAD] AutoCAD & WebAssembly: Moving a 30 Year Code Base to the Web](https://www.infoq.com/presentations/autocad-webassembly/)
