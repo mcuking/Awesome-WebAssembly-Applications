@@ -471,6 +471,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[TheFaceRatio] Runs 478-landmark MediaPipe facial geometry, face-shape classification, symmetry mirror, and 12-season OKLab color analysis locally in the browser via WebAssembly/WebGL with automatic CPU fallback and 6 languages; zero photo uploads for local measurements and no account required. Open-source MIT math package: [facial-geometry-ratios](https://github.com/soler-yang/facial-geometry-ratios)](https://thefaceratio.com/)
 
+- [Ciada](https://ciada.dev/demo/) - Forced aligner that runs in the browser. Give it a recording and its transcript, and it finds when each word is spoken.
+
 ### Databases
 
 - [[absurd-sql] A future for SQL on the web](https://jlongster.com/future-sql-web)
