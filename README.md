@@ -414,6 +414,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[miuAgent] Browser-local DeepSeek Harness workspace: WebAssembly-powered offline Python sandbox (Pyodide) and SQLite session store, plus Bash terminal, PDF rendering, OPFS workspace](https://github.com/tianshanghong/miuagent)
 
+- [Dockerfile Explorer](https://depot.dev/dockerfile-explorer) - Shows the BuildKit operations a Dockerfile turns into as you edit it, with build args and target stages you can change. BuildKit's own Dockerfile parser is compiled from Go to WebAssembly and runs locally in the browser.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
