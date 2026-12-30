@@ -421,6 +421,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Dockerfile Explorer](https://depot.dev/dockerfile-explorer) - Shows the BuildKit operations a Dockerfile turns into as you edit it, with build args and target stages you can change. BuildKit's own Dockerfile parser is compiled from Go to WebAssembly and runs locally in the browser.
 
+- [[ToolConv] Free suite of 50 browser-local file and developer tools (PDF merge/split/compress/OCR, single-threaded AVIF WASM encoder, HEIC/WebP conversion, FFmpeg WASM Video-to-GIF, CSV/JSON/JWT/SQL) running client-side with zero server uploads and no sign-up.](https://toolconv.com/)
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
