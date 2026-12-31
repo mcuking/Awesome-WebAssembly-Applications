@@ -213,7 +213,7 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[berrry.wine] Run unmodified Windows 95/98 executables directly in the browser: the StarCraft, Diablo, Quake II and Half-Life demos, Space Cadet Pinball, SkiFree, Winamp and 180 games on its compatibility list, with DirectX/OpenGL, phone touch controls and LAN multiplayer over WebRTC. The x86 interpreter and Win32 layer are written directly in WebAssembly Text (no Rust/C compiler, no OS image); guest binaries run as-is. Source: github.com/vgrichina/berrry-wine](https://berrry.wine)
 
-- [[GLAS] GLAS = WebGL + Assembly Script(WASM);](https://dev.to/zoedreams/glas-webgl-assembly-script-wasm-i40)
+- [[GLAS] GLAS = WebGL + Assembly Script(WASM);](https://github.com/lume/glas)
 
 - [[白鹭引擎] WebAssembly 在白鹭引擎5.0中的实践](https://zhuanlan.zhihu.com/p/30513129)
 
@@ -427,7 +427,7 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
 
-- [[ONNX.js] ONNX.js machine learning with WebAssembly](https://github.com/Microsoft/onnxjs)
+- [[ONNX.js] ONNX.js machine learning with WebAssembly](https://github.com/microsoft/onnxruntime/tree/main/js/web)
 
 - [[LocalMode] Local-first browser AI toolkit running LLMs, Whisper speech-to-text, Kokoro text-to-speech, CLIP and vision models via WebAssembly and WebGPU, entirely on-device](https://github.com/LocalMode-AI/LocalMode)
 
@@ -473,7 +473,7 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 ### Databases
 
-- [[absurd-sql] A future for SQL on the web](https://jlongster.com/future-sql-web)
+- [[absurd-sql] A future for SQL on the web](https://github.com/jlongster/absurd-sql)
 
 - [[飞书] 飞书 WASM 实践——SQLite 篇](https://juejin.cn/post/6986579588075913223)
 
@@ -546,7 +546,7 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Ethereum] Ethereum WebAssembly Docs](https://ewasm.readthedocs.io/en/mkdocs/)
 
-- [[NEAR] A blockchain that runs smart contracts on a WebAssembly Virtual Machine](https://docs.near.org/docs/develop/contracts/overview)
+- [[NEAR] A blockchain that runs smart contracts on a WebAssembly Virtual Machine](https://docs.near.org/smart-contracts/what-is)
 
 - [[Spacemesh] Spacemesh WebAssembly VM](https://medium.com/spacemesh/svm-446b106025bd)
 
