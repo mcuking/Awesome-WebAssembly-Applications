@@ -224,6 +224,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [berrry.wine](https://berrry.wine) — Run unmodified Windows 95/98 executables directly in the browser: the StarCraft, Diablo, Quake II and Half-Life demos, Space Cadet Pinball, SkiFree, Winamp and 180 games on its compatibility list, with DirectX/OpenGL, phone touch controls and LAN multiplayer over WebRTC. The x86 interpreter and Win32 layer are written directly in WebAssembly Text (no Rust/C compiler, no OS image); guest binaries run as-is. Source: github.com/vgrichina/berrry-wine
 
+- [Long Light](https://hub.krate.tech/run/v5bb680ba590) — A 3D hang-gliding game written in Rust: glide through rings of light over mountains. One WebAssembly component that plays in the browser and runs natively on macOS, Windows and Linux.
+
 - [GLAS](https://github.com/lume/glas) — WebGL + Assembly Script(WASM)
 
 - [白鹭引擎](https://zhuanlan.zhihu.com/p/30513129) — WebAssembly 在白鹭引擎5.0中的实践
