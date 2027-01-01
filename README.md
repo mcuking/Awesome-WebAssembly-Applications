@@ -174,6 +174,10 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Jamlo](https://jamlo.app/studio/) - Browser-local music practice workstation built on a C++17 WebAssembly AudioWorklet (`Signalsmith Stretch` 0.25x-2.00x pitch-locked slowdown, +/-12 semitone and 432 Hz tuning, chord/BPM analysis, smart metronome, 3-band EQ) and `onnxruntime-web` (WASM SIMD / WebGPU) for 100% on-device 4-stem and 6-stem separation (vocals, guitar, piano, bass, drums, other) plus guitar and bass TAB transcription, backed by [reproducible CC BY 4.0 benchmarks](https://github.com/JackieJLZW/jamlo-research). Files never leave the device; no login required.
 
+- [Calco](https://leofdezzz.github.io/calco/) — [Open-source](https://github.com/leofdezzz/calco) browser app that traces a song's guitar sound using Demucs, WebAssembly/WebGPU and NAM captures, processing audio locally.
+
+- [frameyeet](https://frameyeet.com) - Free browser video editor that turns long gameplay recordings and travel vlogs into 9:16 shorts. Auto captions run on the device with WebAssembly and WebGPU, and the video is never uploaded.
+
 - [BatchBG](https://batchbg.com/) — Free bulk background remover that runs a segmentation model locally in the browser with WebAssembly, processes a whole folder of images in one queue and exports a ZIP; images are not uploaded.
 
 ### Visualization
@@ -216,7 +220,7 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[berrry.wine] Run unmodified Windows 95/98 executables directly in the browser: the StarCraft, Diablo, Quake II and Half-Life demos, Space Cadet Pinball, SkiFree, Winamp and 180 games on its compatibility list, with DirectX/OpenGL, phone touch controls and LAN multiplayer over WebRTC. The x86 interpreter and Win32 layer are written directly in WebAssembly Text (no Rust/C compiler, no OS image); guest binaries run as-is. Source: github.com/vgrichina/berrry-wine](https://berrry.wine)
 
-- [[GLAS] GLAS = WebGL + Assembly Script(WASM);](https://dev.to/zoedreams/glas-webgl-assembly-script-wasm-i40)
+- [[GLAS] GLAS = WebGL + Assembly Script(WASM);](https://github.com/lume/glas)
 
 - [[白鹭引擎] WebAssembly 在白鹭引擎5.0中的实践](https://zhuanlan.zhihu.com/p/30513129)
 
@@ -271,6 +275,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [[vim.wasm] Vim editor ported to WebAssembly](https://github.com/rhysd/vim.wasm)
 
 - [[PDFArenaArc] 100% private in-browser PDF productivity suite (compress, merge, split, redact) running entirely client-side via WebAssembly with zero server uploads](https://pdfarenaarc.com)
+
+- [[IoT Visualized] Arduino sketches compiled by avr-gcc built to WebAssembly and run on a simulated Uno next to interactive 3D pinouts, entirely in the browser](https://jsa-masterchief.github.io/iot-visualized/)
 
 - [[OrigamiTools] Free, ad-free suite of 75 browser-local file tools (PDF, image, OCR, audio/video, and DuckDB-WASM SQL) with a UI in 20 languages using WebAssembly, Web Workers, and client-side ONNX Runtime, paired with MIT-licensed privacy-audit and PDF redaction verifiers on GitHub.](https://origamitools.com)
 
@@ -426,11 +432,15 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[ToolConv] Free suite of 50 browser-local file and developer tools (PDF merge/split/compress/OCR, single-threaded AVIF WASM encoder, HEIC/WebP conversion, FFmpeg WASM Video-to-GIF, CSV/JSON/JWT/SQL) running client-side with zero server uploads and no sign-up.](https://toolconv.com/)
 
+- [UNFCK](https://unfck.site) - 782 free tools in the browser for PDF, images, video, audio, text and data. Video conversion runs on FFmpeg compiled to WebAssembly, AVIF export uses the jSquash encoder and HEIC photos are decoded with libheif, also WebAssembly. Files are processed on the device and not uploaded; no account. The site shows ads.
+
+- [EditAnyText](https://editanytext.in/) — change the words in a photo or PDF and keep the same font, in your browser
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
 
-- [[ONNX.js] ONNX.js machine learning with WebAssembly](https://github.com/Microsoft/onnxjs)
+- [[ONNX.js] ONNX.js machine learning with WebAssembly](https://github.com/microsoft/onnxruntime/tree/main/js/web)
 
 - [[LocalMode] Local-first browser AI toolkit running LLMs, Whisper speech-to-text, Kokoro text-to-speech, CLIP and vision models via WebAssembly and WebGPU, entirely on-device](https://github.com/LocalMode-AI/LocalMode)
 
@@ -474,9 +484,11 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[TheFaceRatio] Runs 478-landmark MediaPipe facial geometry, face-shape classification, symmetry mirror, and 12-season OKLab color analysis locally in the browser via WebAssembly/WebGL with automatic CPU fallback and 6 languages; zero photo uploads for local measurements and no account required. Open-source MIT math package: [facial-geometry-ratios](https://github.com/soler-yang/facial-geometry-ratios)](https://thefaceratio.com/)
 
+- [Ciada](https://ciada.dev/demo/) - Forced aligner that runs in the browser. Give it a recording and its transcript, and it finds when each word is spoken.
+
 ### Databases
 
-- [[absurd-sql] A future for SQL on the web](https://jlongster.com/future-sql-web)
+- [[absurd-sql] A future for SQL on the web](https://github.com/jlongster/absurd-sql)
 
 - [[飞书] 飞书 WASM 实践——SQLite 篇](https://juejin.cn/post/6986579588075913223)
 
@@ -549,7 +561,7 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[Ethereum] Ethereum WebAssembly Docs](https://ewasm.readthedocs.io/en/mkdocs/)
 
-- [[NEAR] A blockchain that runs smart contracts on a WebAssembly Virtual Machine](https://docs.near.org/docs/develop/contracts/overview)
+- [[NEAR] A blockchain that runs smart contracts on a WebAssembly Virtual Machine](https://docs.near.org/smart-contracts/what-is)
 
 - [[Spacemesh] Spacemesh WebAssembly VM](https://medium.com/spacemesh/svm-446b106025bd)
 
