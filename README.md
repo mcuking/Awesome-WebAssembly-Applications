@@ -171,6 +171,7 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [TinyGIF](https://tinygif.app) — Free browser-local GIF compressor, emote resizer, and converter powered by WebAssembly (`gifsicle` and `ffmpeg.wasm`). Supports one-click size targets (128 KB, 256 KB, 512 KB, 1 MB, 10 MB) for Discord, Twitch, Kick, Slack, and Steam, plus Video/WebP/APNG to GIF and GIF to MP4. All processing runs on-device with no file uploads and no sign-up.
 
 - [CleanVideoSound](https://cleanvideosound.com/) - Mute a video, extract a WAV, replace a soundtrack or find quiet sections locally with FFmpeg.wasm and the Web Audio API. Compatible video streams are copied without re-encoding. Full-length speech separation sends the extracted audio online.
+
 - [Jamlo](https://jamlo.app/studio/) - Browser-local music practice workstation built on a C++17 WebAssembly AudioWorklet (`Signalsmith Stretch` 0.25x-2.00x pitch-locked slowdown, +/-12 semitone and 432 Hz tuning, chord/BPM analysis, smart metronome, 3-band EQ) and `onnxruntime-web` (WASM SIMD / WebGPU) for 100% on-device 4-stem and 6-stem separation (vocals, guitar, piano, bass, drums, other) plus guitar and bass TAB transcription, backed by [reproducible CC BY 4.0 benchmarks](https://github.com/JackieJLZW/jamlo-research). Files never leave the device; no login required.
 
 ### Visualization
@@ -198,6 +199,7 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [[EdgeDepth Terminal] Replay crypto order books and trades in the browser with an open-source C++ terminal compiled to WebAssembly.](https://edgedepth.com/open-source)
 
 - [[FoldBase] Fold a paper airplane in the browser: a Rust geometry kernel in WebAssembly works out the layers, mass and balance point after every fold](https://foldbase.net/fold)
+
 - [[BotsTest AI Lab] Browser 3D Robotics Simulator powered by MuJoCo 4.2.0 WASM & Rapier3D WASM (74 robots, 35 scenes)](https://ai.botstest.com/)
 
 ### Games
