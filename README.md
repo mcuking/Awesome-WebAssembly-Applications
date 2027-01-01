@@ -173,6 +173,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [CleanVideoSound](https://cleanvideosound.com/) - Mute a video, extract a WAV, replace a soundtrack or find quiet sections locally with FFmpeg.wasm and the Web Audio API. Compatible video streams are copied without re-encoding. Full-length speech separation sends the extracted audio online.
 - [Jamlo](https://jamlo.app/studio/) - Browser-local music practice workstation built on a C++17 WebAssembly AudioWorklet (`Signalsmith Stretch` 0.25x-2.00x pitch-locked slowdown, +/-12 semitone and 432 Hz tuning, chord/BPM analysis, smart metronome, 3-band EQ) and `onnxruntime-web` (WASM SIMD / WebGPU) for 100% on-device 4-stem and 6-stem separation (vocals, guitar, piano, bass, drums, other) plus guitar and bass TAB transcription, backed by [reproducible CC BY 4.0 benchmarks](https://github.com/JackieJLZW/jamlo-research). Files never leave the device; no login required.
 
+- [Calco](https://leofdezzz.github.io/calco/) — [Open-source](https://github.com/leofdezzz/calco) browser app that traces a song's guitar sound using Demucs, WebAssembly/WebGPU and NAM captures, processing audio locally.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
