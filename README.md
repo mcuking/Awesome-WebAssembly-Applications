@@ -180,6 +180,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [BatchBG](https://batchbg.com/) — Free bulk background remover that runs a segmentation model locally in the browser with WebAssembly, processes a whole folder of images in one queue and exports a ZIP; images are not uploaded.
 
+- [ExactGIF](https://exactgif.com/) - Uses a Rust encoder compiled to WebAssembly to convert video clips to GIFs in the browser. It optimizes unlocked settings to meet a byte limit while preserving user-selected constraints such as width or frame rate.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
