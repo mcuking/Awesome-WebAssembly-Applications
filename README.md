@@ -425,6 +425,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[ToolConv] Free suite of 50 browser-local file and developer tools (PDF merge/split/compress/OCR, single-threaded AVIF WASM encoder, HEIC/WebP conversion, FFmpeg WASM Video-to-GIF, CSV/JSON/JWT/SQL) running client-side with zero server uploads and no sign-up.](https://toolconv.com/)
 
+- [UNFCK](https://unfck.site) - 782 free tools in the browser for PDF, images, video, audio, text and data. Video conversion runs on FFmpeg compiled to WebAssembly, AVIF export uses the jSquash encoder and HEIC photos are decoded with libheif, also WebAssembly. Files are processed on the device and not uploaded; no account. The site shows ads.
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
