@@ -273,6 +273,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[PDFArenaArc] 100% private in-browser PDF productivity suite (compress, merge, split, redact) running entirely client-side via WebAssembly with zero server uploads](https://pdfarenaarc.com)
 
+- [[IoT Visualized] Arduino sketches compiled by avr-gcc built to WebAssembly and run on a simulated Uno next to interactive 3D pinouts, entirely in the browser](https://jsa-masterchief.github.io/iot-visualized/)
+
 - [[OrigamiTools] Free, ad-free suite of 75 browser-local file tools (PDF, image, OCR, audio/video, and DuckDB-WASM SQL) with a UI in 20 languages using WebAssembly, Web Workers, and client-side ONNX Runtime, paired with MIT-licensed privacy-audit and PDF redaction verifiers on GitHub.](https://origamitools.com)
 
 - [[PDFOnce] Privacy-first suite of 48 browser-local PDF tools (edit, merge, compress, sign, redact, OCR) running client-side via WebAssembly/JS with zero file uploads](https://pdfonce.app/)
