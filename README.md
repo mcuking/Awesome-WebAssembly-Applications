@@ -175,6 +175,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Calco](https://leofdezzz.github.io/calco/) — [Open-source](https://github.com/leofdezzz/calco) browser app that traces a song's guitar sound using Demucs, WebAssembly/WebGPU and NAM captures, processing audio locally.
 
+- [frameyeet](https://frameyeet.com) - Free browser video editor that turns long gameplay recordings and travel vlogs into 9:16 shorts. Auto captions run on the device with WebAssembly and WebGPU, and the video is never uploaded.
+
 ### Visualization
 
 - [[Google Earth] Chromium Blog: WebAssembly brings Google Earth to more ...](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html)
