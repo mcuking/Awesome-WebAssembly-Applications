@@ -427,6 +427,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [UNFCK](https://unfck.site) - 782 free tools in the browser for PDF, images, video, audio, text and data. Video conversion runs on FFmpeg compiled to WebAssembly, AVIF export uses the jSquash encoder and HEIC photos are decoded with libheif, also WebAssembly. Files are processed on the device and not uploaded; no account. The site shows ads.
 
+- [EditAnyText](https://editanytext.in/) — change the words in a photo or PDF and keep the same font, in your browser
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
