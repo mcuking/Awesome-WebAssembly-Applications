@@ -182,6 +182,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [ExactGIF](https://exactgif.com/) — Uses a Rust encoder compiled to WebAssembly to convert video clips to GIFs in the browser. It optimizes unlocked settings to meet a byte limit while preserving user-selected constraints such as width or frame rate.
 
+- [Superframes](https://www.superframes.io) - Browser video editor with a multitrack timeline, where you can also type the edit you want. FFmpeg.wasm and WebCodecs handle the video, and captions come from Whisper on ONNX Runtime Web. Editing and export run on the device and the video file is not uploaded for an edit; the AI gets the request, the transcript and a few small frames. Free to edit, first export free without an account, then a paid plan.
+
 ### Visualization
 
 - [Google Earth](https://blog.chromium.org/2019/06/webassembly-brings-google-earth-to-more.html) — Chromium Blog: WebAssembly brings Google Earth to more ...
