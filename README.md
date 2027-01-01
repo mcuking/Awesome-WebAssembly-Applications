@@ -326,6 +326,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [ConvertSTL](https://convertstl.com) — Free browser-based 3D file converter, viewer and STL toolkit. STEP and IGES are tessellated by OpenCascade compiled to WebAssembly, alongside mesh formats (STL, OBJ, 3MF, PLY, GLB, glTF, FBX, DAE) and vector input (SVG, DXF); there are per-format viewers and STL repair, scale and simplify tools. Nothing is uploaded and no account is needed.
 
+- [splan2dxf](https://oopssec.github.io/splan2dxf/) — View ABACOM sPlan 8 schematics and export editable DXF locally in the browser with a Go engine compiled to WebAssembly. sPlan 7 support is in beta.
+
 - [FixSTL](https://fixstl.ai) — Free browser-based STL and 3MF mesh checker and repair tool powered by a Rust engine compiled to WebAssembly in a Web Worker. Fixes holes, non-manifold edges, flipped normals and small self-intersections with a conservative shape guard, plus nozzle-aware wall-thickness checks and batch repair (up to 20 files as zip + CSV). Nothing is uploaded and no account is needed.
 
 - [BrainCoder](https://braincoder.vercel.app) — 123+ free privacy-first browser tools — PDF compress/merge/split/redact/protect, images, JSON/SQL/XML formatters, regex, hashes, generators, converters — on a Rust/WASM (zpdf) PDF core, MIT open source; files never leave the device (proof page at /verify).
