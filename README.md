@@ -208,6 +208,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[FoldBase] Fold a paper airplane in the browser: a Rust geometry kernel in WebAssembly works out the layers, mass and balance point after every fold](https://foldbase.net/fold)
 
+- [[BotsTest AI Lab] Browser 3D Robotics Simulator powered by MuJoCo 4.2.0 WASM & Rapier3D WASM (74 robots, 35 scenes)](https://ai.botstest.com/)
+
 ### Games
 
 - [[Mu Veyra] MU Online Season 6 in the browser: no download, no installation, 7 classes, Castle Siege, guilds and PvP. The client runs on WebAssembly with WebGPU (WebGL2 fallback).](https://muveyra.com/play/)
