@@ -173,6 +173,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [CleanVideoSound](https://cleanvideosound.com/) - Mute a video, extract a WAV, replace a soundtrack or find quiet sections locally with FFmpeg.wasm and the Web Audio API. Compatible video streams are copied without re-encoding. Full-length speech separation sends the extracted audio online.
 - [Jamlo](https://jamlo.app/studio/) - Browser-local music practice workstation built on a C++17 WebAssembly AudioWorklet (`Signalsmith Stretch` 0.25x-2.00x pitch-locked slowdown, +/-12 semitone and 432 Hz tuning, chord/BPM analysis, smart metronome, 3-band EQ) and `onnxruntime-web` (WASM SIMD / WebGPU) for 100% on-device 4-stem and 6-stem separation (vocals, guitar, piano, bass, drums, other) plus guitar and bass TAB transcription, backed by [reproducible CC BY 4.0 benchmarks](https://github.com/JackieJLZW/jamlo-research). Files never leave the device; no login required.
 
+- [Calco](https://leofdezzz.github.io/calco/) — [Open-source](https://github.com/leofdezzz/calco) browser app that traces a song's guitar sound using Demucs, WebAssembly/WebGPU and NAM captures, processing audio locally.
+
 - [frameyeet](https://frameyeet.com) - Free browser video editor that turns long gameplay recordings and travel vlogs into 9:16 shorts. Auto captions run on the device with WebAssembly and WebGPU, and the video is never uploaded.
 
 ### Visualization
@@ -425,6 +427,10 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [[ToolConv] Free suite of 50 browser-local file and developer tools (PDF merge/split/compress/OCR, single-threaded AVIF WASM encoder, HEIC/WebP conversion, FFmpeg WASM Video-to-GIF, CSV/JSON/JWT/SQL) running client-side with zero server uploads and no sign-up.](https://toolconv.com/)
 
+- [UNFCK](https://unfck.site) - 782 free tools in the browser for PDF, images, video, audio, text and data. Video conversion runs on FFmpeg compiled to WebAssembly, AVIF export uses the jSquash encoder and HEIC photos are decoded with libheif, also WebAssembly. Files are processed on the device and not uploaded; no account. The site shows ads.
+
+- [EditAnyText](https://editanytext.in/) — change the words in a photo or PDF and keep the same font, in your browser
+
 ### Machine Learning
 
 - [[TensorFlow.js] Supercharging the TensorFlow.js WebAssembly backend with SIMD and multi-threading](https://blog.tensorflow.org/2020/09/supercharging-tensorflowjs-webassembly.html?m=1)
@@ -472,6 +478,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [[The Face Report] Free browser-based face shape detector and 30+ facial proportion calculators running Google MediaPipe's 478-landmark Face Landmarker locally via WebAssembly/WebGL; photos stay on the device with zero upload and no account required](https://thefacereport.com/tools/face-shape)
 
 - [[TheFaceRatio] Runs 478-landmark MediaPipe facial geometry, face-shape classification, symmetry mirror, and 12-season OKLab color analysis locally in the browser via WebAssembly/WebGL with automatic CPU fallback and 6 languages; zero photo uploads for local measurements and no account required. Open-source MIT math package: [facial-geometry-ratios](https://github.com/soler-yang/facial-geometry-ratios)](https://thefaceratio.com/)
+
+- [Ciada](https://ciada.dev/demo/) - Forced aligner that runs in the browser. Give it a recording and its transcript, and it finds when each word is spoken.
 
 ### Databases
 
