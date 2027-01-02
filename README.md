@@ -492,6 +492,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Ciada](https://ciada.dev/demo/) — Forced aligner that runs in the browser. Give it a recording and its transcript, and it finds when each word is spoken.
 
+- [ExamSlice](https://examslice.cc/) — Open-source (Apache-2.0) local-first exam paper question splitter and multi-level nester (`Section → Question → Sub-Question → Linked Figures`) running PP-DocLayout-Plus-L, PP-OCRv5, and a 3.35 MB 2D layout-graph transformer in the browser via ONNX Runtime Web (WebGPU with multi-threaded WebAssembly fallback). Handles 1/2/3-column spreads and multi-page PDFs entirely on-device with zero upload and no account ([github.com/examslice/examslice](https://github.com/examslice/examslice)).
+
 ### Databases
 
 - [absurd-sql](https://github.com/jlongster/absurd-sql) — A future for SQL on the web
