@@ -85,8 +85,6 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Zoom](https://www.infoq.com/news/2020/08/zoom-web-chrome-apis/) — Zoom on Web: WebAssembly SIMD, WebTransport, and WebCodecs
 
-- [Agora](https://www.agora.io/cn/community/blog-121-category-21976) — 如何通过 WebAssembly 在 Web 进行实时视频人像分割
-
 - [Google Meet](https://ai.googleblog.com/2020/10/background-features-in-google-meet.html) — Background Features in Google Meet, Powered by Web ML
 
 - [FFmpeg.wasm](https://blog.scottlogic.com/2020/11/23/ffmpeg-webassembly.html) — In-browser transcoding of video files with FFmpeg and WebAssembly
@@ -280,8 +278,6 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [vim.wasm](https://github.com/rhysd/vim.wasm) — Vim editor ported to WebAssembly
 
-- [PDFArenaArc](https://pdfarenaarc.com) — 100% private in-browser PDF productivity suite (compress, merge, split, redact) running entirely client-side via WebAssembly with zero server uploads
-
 - [IoT Visualized](https://jsa-masterchief.github.io/iot-visualized/) — Arduino sketches compiled by avr-gcc built to WebAssembly and run on a simulated Uno next to interactive 3D pinouts, entirely in the browser
 
 - [OrigamiTools](https://origamitools.com) — Free, ad-free suite of 75 browser-local file tools (PDF, image, OCR, audio/video, and DuckDB-WASM SQL) with a UI in 20 languages using WebAssembly, Web Workers, and client-side ONNX Runtime, paired with MIT-licensed privacy-audit and PDF redaction verifiers on GitHub.
@@ -307,8 +303,6 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [PDFree](https://pdfree.io) — 30+ free browser-based PDF tools: merge, split, compress, OCR, sign, redact, protect, and convert to/from Word/Excel/PowerPoint/Markdown. Client-side via pdf-lib/pdf.js WebAssembly; files never leave the browser. Open source (AGPLv3), 14 languages.
 
 - [ConvertiZen](https://convertizen.netlify.app) — Privacy-friendly document converter (PDF, Word, Excel, images) running entirely in the browser via WebAssembly. No file uploads, no server processing.
-
-- [hushvert](https://hushvert.com) — Privacy-first file converter (images incl. HEIC/JPEG XL, PDF page operations, archives, audio, small video) running entirely in the browser via WebAssembly. No file uploads, no server processing.
 
 - [gottrix](https://gottrix.app/en/merge-pdf) — Client-side file conversion suite (500+ tools: PDF, image, audio, video, data formats) built on WebAssembly. No uploads, works offline after first visit, 25+ languages.
 
@@ -345,8 +339,6 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 - [Fullbleed](https://docs.fullbleed.dev/assets/browser-demo/index.html) — Create PDF invoices and reports from editable HTML/CSS using a Rust engine compiled to WebAssembly. Runs in a browser worker with PNG previews and PDF downloads; includes a complete MIT-licensed application project.
 
 - [PixVibe](https://pixvibe.ai) — Free image tools in the browser: remove backgrounds with ONNX Runtime Web, compress to a target file size and convert HEIC, WebP, AVIF, PNG and JPG with WebAssembly codecs (jSquash, libheif), plus resize, crop and AI upscale. Images are processed on the device and are not uploaded.
-
-- [Koddo Python Playground](https://koddo.ru/playground/python) — Python editor that runs code in the browser using Pyodide/WebAssembly, with a Russian-language interface and step-by-step execution. The core playground is free and requires no account.
 
 - [Uttily Media Tools](https://media.uttily.com) — Free browser-based video and audio tools (convert, compress, trim, video to GIF, extract audio) built on ffmpeg.wasm, plus speech-to-text and auto subtitles with Whisper via Transformers.js. Files are processed locally and never uploaded; no account, available in 11 languages.
 
@@ -533,27 +525,17 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 ### Cloud
 
-- [Fermyon](https://www.fermyon.com/blog/introducing-spin) — Introducing Spin
-
 - [Wasm Workers Server](https://wasmlabs.dev/articles/run-workers-anywhere/) — Run your workers anywhere with WebAssembly
 
 - [Cloudflare](https://blog.cloudflare.com/webassembly-on-cloudflare-workers/) — WebAssembly on Cloudflare Workers
 
 - [Fastly](https://www.fastly.com/blog/announcing-lucet-fastly-native-webassembly-compiler-runtime) — Announcing Lucet: Fastly’s native WebAssembly compiler and runtime
 
-- [Atmo](https://blog.suborbital.dev/building-for-a-future-based-on-webassembly) — Building for a future based on WebAssembly
-
 - [Krustlet](https://deislabs.io/posts/introducing-krustlet/) — Introducing Krustlet, the WebAssembly Kubelet
 
 - [WasmEdge](https://zhuanlan.zhihu.com/p/297753460) — 初探 WebAssembly 在 serverless 中的应用
 
 - [Kubernetes](https://developer.aliyun.com/article/744310) — WebAssembly 与 Kubernetes 双剑合璧
-
-- [Vino](https://vino.dev/) — Code less, build more
-
-- [Easegress](https://megaease.com/blog/2021/09/08/how-to-do-an-online-flash-sale-event-with-easegress-and-webassembly/) — How to do an online flash sale event with Easegress and WebAssembly
-
-- [MOSN](https://mosn.io/blog/posts/mosn-wasm-framework/) — WebAssembly 在 MOSN 中的实践 - 基础框架篇
 
 - [Cosmonic](https://cosmonic.com/) — Imagine. Create. Scale.
 
