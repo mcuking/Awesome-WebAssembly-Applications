@@ -272,6 +272,8 @@ Welcome PR if you find some Awsome WebAssembly Applications 🤣
 
 - [Chess Analyzer](https://chessanalyzer.org/) — Reviews chess games imported from Chess.com, Lichess, or PGN using Stockfish 18 compiled to WebAssembly, marking key turning points and explaining individual moves; free with no account.
 
+- [Terminal Wordle Simulator](https://shivammahajan.com/wordle-simulator/) — Play a five-letter guessing game backed by C compiled to WebAssembly, and inspect the hash bucket and letter counts after each guess.
+
 ### Online Productive Tools
 
 - [AutoCAD](https://www.infoq.com/presentations/autocad-webassembly/) — AutoCAD & WebAssembly: Moving a 30 Year Code Base to the Web
